@@ -1,0 +1,542 @@
+{
+  "store": {
+    "name": "Dumont Creamery & Caf\u00e9 \u2014 Sugar Land",
+    "shortName": "Dumont Sugar Land",
+    "tagline": "Small-batch world ice cream, shade-grown Karafa espresso, ceremonial matcha, boba & royal falooda.",
+    "address": "4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479",
+    "mapsUrl": "https://maps.google.com/?q=4734+LJ+Parkway+Ste+300+Sugar+Land+TX+77479",
+    "phone": "(281) 555-0199",
+    "instagram": "@dumont.sugarland",
+    "taxRatePercent": 8.25,
+    "taxRateCloverUnits": 825000,
+    "hours": [
+      {
+        "days": "Mon \u2013 Thu",
+        "time": "12:00 PM \u2013 10:00 PM"
+      },
+      {
+        "days": "Fri \u2013 Sat",
+        "time": "12:00 PM \u2013 11:00 PM"
+      },
+      {
+        "days": "Sunday",
+        "time": "12:00 PM \u2013 10:00 PM"
+      }
+    ]
+  },
+  "heroPillars": [
+    {
+      "id": "scoops",
+      "label": "Scoops",
+      "audience": "For the kid in you.",
+      "caption": "20+ global & classic small-batch scoops, plus dairy-free plant-based sorbets.",
+      "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "coffee",
+      "label": "Coffee",
+      "audience": "For the grown-up in you.",
+      "caption": "Shade-grown Karafa espresso pulled fresh on our La Marzocco, hot or iced.",
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "sips",
+      "label": "Boba",
+      "audience": "For the teen in you.",
+      "caption": "Brewed milk teas, bright fruit teas, and house-cooked chewy tapioca pearls.",
+      "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "falooda",
+      "label": "Falooda",
+      "audience": "For the whole table.",
+      "caption": "Layered South Asian dessert drinks with basil seeds, vermicelli, roasted nuts & ice cream.",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "scoopSizes": [
+    {
+      "id": "small",
+      "label": "Single Scoop",
+      "priceCents": 479
+    },
+    {
+      "id": "double",
+      "label": "Double Scoop",
+      "priceCents": 695
+    },
+    {
+      "id": "flight",
+      "label": "4-Scoop Flight",
+      "priceCents": 1399
+    },
+    {
+      "id": "shake",
+      "label": "Craft Milkshake",
+      "priceCents": 899
+    }
+  ],
+  "matchaLayers": [
+    {
+      "step": 4,
+      "title": "Velvet Cold Foam",
+      "detail": "Lightly whipped strawberry or vanilla cloud foam poured to crown the glass."
+    },
+    {
+      "step": 3,
+      "title": "Hand-Whisked Ceremonial Matcha",
+      "detail": "First-harvest ceremonial matcha whisked to order in small bowls for zero bitterness."
+    },
+    {
+      "step": 2,
+      "title": "Chilled Oat or Whole Milk",
+      "detail": "Silky cold milk that balances the earthy umami of ceremonial green tea."
+    },
+    {
+      "step": 1,
+      "title": "House Fruit Pur\u00e9e",
+      "detail": "Real crushed strawberry, mango, or ube cream layered cleanly at the base."
+    }
+  ],
+  "items": [
+    {
+      "id": "scoop-biscoff",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Biscoff Cookie Butter",
+      "origin": "Inspired by Belgium",
+      "priceCents": 479,
+      "description": "Velvety sweet cream folded with caramelized speculoos spread and crisp toasted Biscoff crumbles in every spoonful.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-hokey-pokey",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Hokey Pokey",
+      "origin": "Inspired by New Zealand",
+      "priceCents": 479,
+      "description": "Silky vanilla bean ice cream studded with golden honeycomb toffee nuggets that melt into a crisp caramel snap.",
+      "dietary": [
+        "Gluten Free",
+        "Contains Soy"
+      ],
+      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-filter-coffee",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Madras Filter Coffee",
+      "origin": "Inspired by South India",
+      "priceCents": 479,
+      "description": "Slow-steeped dark roast and chicory decoction churned into rich cream for an unmistakable South Indian caf\u00e9 finish.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-kheer",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Royal Kheer",
+      "origin": "Inspired by South Asia",
+      "priceCents": 479,
+      "description": "Slow-simmered saffron and green cardamom sweet cream finished with toasted almond slivers.",
+      "dietary": [
+        "Gluten Free",
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-raspberry-mascarpone",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Raspberry Mascarpone",
+      "origin": "Inspired by Italy",
+      "priceCents": 479,
+      "description": "Lush Italian mascarpone cream rippled with bright, tart red raspberry compote for a balanced, pastry-shop scoop.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-la-ferraro",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "La Ferraro",
+      "origin": "Inspired by Italy",
+      "priceCents": 479,
+      "description": "Roasted Piedmont-style hazelnut chocolate ice cream layered with crisp cocoa-hazelnut crunch.",
+      "dietary": [
+        "Contains Nuts",
+        "Contains Soy"
+      ],
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-mint-basil-sorbet",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Mint Basil Sorbet",
+      "origin": "Plant-Based Sorbet",
+      "priceCents": 479,
+      "description": "100% plant-based, dairy-free sorbet infused with crisp garden mint and sweet basil \u2014 ultra-clean and refreshing.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-mango-sorbet",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Alphonso Mango Sorbet",
+      "origin": "Plant-Based Sorbet",
+      "priceCents": 479,
+      "description": "Sun-ripened tropical mango pur\u00e9e spun into a velvety, 100% dairy-free sorbet with bright citrus notes.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-ube",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Purple Ube",
+      "origin": "Seasonal Favorite",
+      "priceCents": 479,
+      "description": "Naturally vibrant purple yam ice cream with mellow toasted-vanilla and nutty pistachio-like warmth.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1534706936160-d5ee67737249?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-dumont-chocolate",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Dumont Dark Chocolate",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Deep, slow-cooked single-origin cocoa churned into an unapologetically rich, velvety dark chocolate scoop.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-butterscotch",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Crunchy Butterscotch",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Brown-butter caramel ice cream packed with golden cashew-toffee praline bits for a nostalgic crunch.",
+      "dietary": [
+        "Gluten Free",
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-oreo-caramel",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Oreo Caramel Fudge",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Crushed dark chocolate sandwich cookies swirled with salted caramel ribbons and fudge chunks.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-date-cardamom",
+      "category": "coffee",
+      "subcategory": "Best Sellers",
+      "name": "Date Cardamom Latte",
+      "origin": "Karafa Espresso",
+      "priceCents": 595,
+      "description": "Double-shot Karafa espresso sweetened naturally with Medjool date caramel and freshly cracked green cardamom.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "coffee-pistachio-white-mocha",
+      "category": "coffee",
+      "subcategory": "Best Sellers",
+      "name": "Pistachio White Mocha",
+      "origin": "Karafa Espresso",
+      "priceCents": 595,
+      "description": "Roasted pistachio cream and silky white chocolate melted directly into freshly pulled Karafa espresso.",
+      "dietary": [
+        "Hot or Iced",
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "coffee-spanish-latte",
+      "category": "coffee",
+      "subcategory": "Best Sellers",
+      "name": "Spanish Latte",
+      "origin": "Karafa Espresso",
+      "priceCents": 595,
+      "description": "Rich double espresso poured over sweetened condensed milk, micro-foamed milk, and a whisper of Ceylon cinnamon.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "coffee-iced-kheer",
+      "category": "coffee",
+      "subcategory": "Signatures",
+      "name": "Iced Kheer Affogato Latte",
+      "origin": "Sugar Land Favorite",
+      "priceCents": 625,
+      "description": "Two scoops of our Royal Kheer ice cream blended with bold Karafa espresso and chilled milk \u2014 creamy, spiced, and unforgettable.",
+      "dietary": [
+        "Iced Only",
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "coffee-dumont-blanc",
+      "category": "coffee",
+      "subcategory": "Signatures",
+      "name": "Dumont Blanc",
+      "origin": "Citrus Espresso",
+      "priceCents": 595,
+      "description": "Shaken vanilla espresso over crystal ice crowned with orange-blossom cold foam and fresh grated orange zest.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "matcha-strawberry",
+      "category": "matcha",
+      "subcategory": "Ceremonial",
+      "name": "Strawberry Matcha Latte",
+      "origin": "4-Layer Signature",
+      "priceCents": 595,
+      "description": "House strawberry pur\u00e9e, chilled oat milk, hand-whisked ceremonial matcha, and strawberry cold foam.",
+      "dietary": [
+        "Iced",
+        "Dairy-Free Option"
+      ],
+      "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "matcha-ube",
+      "category": "matcha",
+      "subcategory": "Ceremonial",
+      "name": "Ube Matcha Latte",
+      "origin": "Ceremonial Blend",
+      "priceCents": 595,
+      "description": "Earthy Japanese ceremonial matcha layered over creamy purple ube milk for a striking, lightly sweet cup.",
+      "dietary": [
+        "Iced"
+      ],
+      "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "matcha-lavender",
+      "category": "matcha",
+      "subcategory": "Ceremonial",
+      "name": "Lavender Matcha Latte",
+      "origin": "Botanical Series",
+      "priceCents": 595,
+      "description": "Floral culinary lavender syrup folded into silky milk and topped with freshly whisked ceremonial matcha.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "boba-tiger-stripes",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Tiger Stripes Brown Sugar",
+      "origin": "With Chewy Boba",
+      "priceCents": 675,
+      "description": "Warm brown sugar tapioca pearls swirled along the cup with fresh chilled milk and velvety cream cap.",
+      "dietary": [
+        "Caffeine Free Option"
+      ],
+      "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "boba-thai-tea",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Thai Milk Tea",
+      "origin": "With Chewy Boba",
+      "priceCents": 675,
+      "description": "Slow-brewed spiced Thai black tea poured over condensed milk and house-simmered tapioca pearls.",
+      "dietary": [
+        "Contains Dairy"
+      ],
+      "image": "https://images.unsplash.com/photo-1525803377221-4f6ccdaa5133?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "boba-pink-lips",
+      "category": "sips",
+      "subcategory": "Fruit Tea",
+      "name": "Pink Lips Fruit Tea",
+      "origin": "Refreshing Over Ice",
+      "priceCents": 675,
+      "description": "Crisp hibiscus and berry jasmine tea served over ice with strawberry popping boba and rainbow jelly.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan"
+      ],
+      "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "boba-mangonada",
+      "category": "sips",
+      "subcategory": "Slushes",
+      "name": "Sugar Land Mangonada",
+      "origin": "Sweet & Tangy",
+      "priceCents": 675,
+      "description": "Icy ripe mango slush swirled with tangy chamoy, dusted with Taj\u00edn chili-lime, and topped with mango chunks.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Gluten Free"
+      ],
+      "image": "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "falooda-kheer",
+      "category": "sips",
+      "subcategory": "Falooda",
+      "name": "Royal Kheer Falooda",
+      "origin": "Layered Dessert",
+      "priceCents": 899,
+      "description": "Chilled cardamom milk layered with silky vermicelli, soaked basil seeds, a scoop of Royal Kheer ice cream, and roasted nuts.",
+      "dietary": [
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "falooda-mango",
+      "category": "sips",
+      "subcategory": "Falooda",
+      "name": "Alphonso Mango Falooda",
+      "origin": "Layered Dessert",
+      "priceCents": 899,
+      "description": "Lush mango milk, vermicelli, basil seeds, and a generous scoop of mango ice cream finished with pistachios.",
+      "dietary": [
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "falooda-butterscotch",
+      "category": "sips",
+      "subcategory": "Falooda",
+      "name": "Butterscotch Falooda",
+      "origin": "Layered Dessert",
+      "priceCents": 899,
+      "description": "Caramelized butterscotch milk, vermicelli, basil seeds, Crunchy Butterscotch ice cream, and golden praline crumble.",
+      "dietary": [
+        "Contains Nuts"
+      ],
+      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "inStock": true
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where is Dumont Creamery & Caf\u00e9 located in Sugar Land?",
+      "a": "We are located at 4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479 \u2014 with easy parking and seating for families, coffee dates, and late-night dessert runs."
+    },
+    {
+      "q": "Can we sample ice cream flavors before ordering?",
+      "a": "Always! Ask our team at the counter to taste any flavor \u2014 from Royal Kheer and Hokey Pokey to our dairy-free sorbets \u2014 before you decide."
+    },
+    {
+      "q": "Do you offer dairy-free, vegan, or gluten-free options?",
+      "a": "Yes. We stock 100% plant-based, dairy-free sorbets (such as Mint Basil and Alphonso Mango) made with plant-based stabilizers, plus over a dozen gluten-free ice cream flavors and oat milk for espresso and matcha."
+    },
+    {
+      "q": "Can I order ahead online and skip the line?",
+      "a": "Yes! Add your scoops, lattes, boba, or faloodas right here on our site and check out securely through Clover. Your order prints directly at our Sugar Land counter."
+    }
+  ]
+}
