@@ -8,7 +8,6 @@ function verifyCloverSignature(
 ): boolean {
   if (!signatureHeader) return false;
 
-  // Format: "t=1642599079,v1=abcdef..."
   const parts = Object.fromEntries(
       signatureHeader.split(',').map((part) => {
         const [key, ...rest] = part.trim().split('=');
@@ -44,8 +43,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Server misconfigured' }, { status: 500 });
     }
 
-    const isValid = verifyCloverSignature(rawBody, signature, webhookSecret);
-    if (!isValid) {
+    if (!verifyCloverSignature(rawBody, signature, webhookSecret)) {
       console.warn('[Clover Webhook] Invalid signature');
       return NextResponse.json({ error: 'Invalid signature' }, { status: 401 });
     }
@@ -53,22 +51,15 @@ export async function POST(req: Request) {
     const event = JSON.parse(rawBody);
     console.log('[Clover Webhook Verified]', JSON.stringify(event));
 
-    // Only print when payment is approved/paid
-    const status = String(event?.status || event?.data?.status || '').toUpperCase();
-    const isPaid =
-        status === 'APPROVED' ||
-        status === 'PAID' ||
-        status === 'SUCCESS' ||
-        event?.type === 'PAYMENT';
+    // Hosted Checkout webhook sends: { status: "APPROVED", type: "PAYMENT", id: "<paymentId>", ... }
+    const status = String(event?.status || '').toUpperCase();
+    const paymentId: string | undefined = event?.id;
 
-    // Extract Clover Order ID from the Hosted Checkout webhook payload
-    const orderId: string | undefined =
-        event?.orderId ||
-        event?.merchantOrderId ||
-        event?.data?.orderId ||
-        event?.data?.order?.id;
-
-    if (!isPaid || !orderId) {
+    if (status !== 'APPROVED' || !paymentId) {
+      console.log('[Clover Webhook] Skipping print (not APPROVED or missing payment id)', {
+        status,
+        paymentId,
+      });
       return NextResponse.json({ received: true, printed: false });
     }
 
@@ -81,7 +72,29 @@ export async function POST(req: Request) {
       return NextResponse.json({ received: true, printed: false });
     }
 
-    // Fire the order to the merchant's default Clover order/kitchen printer
+    // Step 1: Fetch the Payment from Clover to get the associated Order ID
+    const paymentRes = await fetch(
+        `${baseUrl}/v3/merchants/${merchantId}/payments/${paymentId}`,
+        {
+          headers: {
+            Accept: 'application/json',
+            Authorization: `Bearer ${restApiToken}`,
+          },
+          cache: 'no-store',
+        }
+    );
+
+    const paymentData = await paymentRes.json().catch(() => ({}));
+    const orderId: string | undefined = paymentData?.order?.id;
+
+    if (!paymentRes.ok || !orderId) {
+      console.error('[Clover Payment Lookup Failed]', paymentRes.status, paymentData);
+      return NextResponse.json({ received: true, printed: false });
+    }
+
+    console.log('[Clover Order Resolved]', { paymentId, orderId });
+
+    // Step 2: Send the Order to the merchant's default Clover order/kitchen printer
     const printRes = await fetch(
         `${baseUrl}/v3/merchants/${merchantId}/print_event`,
         {
@@ -101,7 +114,6 @@ export async function POST(req: Request) {
 
     if (!printRes.ok) {
       console.error('[Clover Print Failed]', printRes.status, printData);
-      // Still return 200 so Clover doesn't infinitely retry a printer config error
       return NextResponse.json({ received: true, printed: false, printError: printData });
     }
 
