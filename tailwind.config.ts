@@ -8,7 +8,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        cream: '#FAF7F2',
+        cream: '#FFFFFF',
         olive: {
           DEFAULT: '#2C4C3B',
           dark: '#1F362A',
