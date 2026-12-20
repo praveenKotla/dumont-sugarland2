@@ -18,7 +18,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: 'Dumont Creamery & Café — Sugar Land, TX | Ice Cream, Coffee, Boba & Falooda',
   description:
-    'Small-batch world ice cream, shade-grown Karafa espresso, ceremonial matcha, boba tea, and royal falooda at 4734 LJ Parkway, Ste. 300 in Sugar Land, TX.',
+    'World-inspired ice cream with unlimited samples, shade-grown Karafa espresso, ceremonial matcha, boba tea, and royal falooda at 4734 LJ Parkway, Ste. 300 in Sugar Land, TX.',
   openGraph: {
     title: 'Dumont Creamery & Café — Sugar Land, TX',
     description:

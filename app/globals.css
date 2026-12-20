@@ -11,3 +11,17 @@ body {
   color: #3A261B;
   -webkit-font-smoothing: antialiased;
 }
+
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-slide-progress {
+  transform-origin: left;
+  animation: slideProgress 4.5s linear forwards;
+}

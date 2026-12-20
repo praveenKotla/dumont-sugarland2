@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Image from 'next/image';
 import {
   ShoppingBag,
@@ -18,6 +18,8 @@ import {
   Check,
   Leaf,
   Maximize2,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react';
 import { createCloverCheckout } from '@/lib/checkout';
 
@@ -116,6 +118,7 @@ function OptimizedImage({
 export default function DumontStorefront({ initialMenu }: { initialMenu: MenuData }) {
   const [menu, setMenu] = useState<MenuData>(initialMenu);
   const [activePillar, setActivePillar] = useState(0);
+  const [sliderPaused, setSliderPaused] = useState(false);
   const [scoopFilter, setScoopFilter] = useState<string>('All');
   const [selectedScoopSize, setSelectedScoopSize] = useState<string>('small');
   const [selectedScoopId, setSelectedScoopId] = useState<string>(
@@ -269,7 +272,21 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
   };
 
   const studioItem = menu.items.find((i) => i.id === studioItemId) || menu.items[0];
-  const currentPillar = menu.heroPillars[activePillar];
+  const currentPillar = menu.heroPillars[activePillar] || menu.heroPillars[0];
+  const totalSlides = menu.heroPillars.length;
+
+  useEffect(() => {
+    if (sliderPaused || totalSlides <= 1) return;
+    const timer = window.setInterval(() => {
+      setActivePillar((prev) => (prev + 1) % totalSlides);
+    }, 4500);
+    return () => window.clearInterval(timer);
+  }, [sliderPaused, totalSlides]);
+
+  const goPrevSlide = () =>
+    setActivePillar((prev) => (prev - 1 + totalSlides) % totalSlides);
+  const goNextSlide = () =>
+    setActivePillar((prev) => (prev + 1) % totalSlides);
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -319,72 +336,173 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
       </header>
 
       {/* Hero Section */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-16 md:pt-14 md:pb-24">
-        <div className="grid lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-olive bg-olive-light px-3.5 py-1.5 rounded-full">
-              <MapPin className="w-3.5 h-3.5" />
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 md:pt-12 md:pb-20 space-y-6">
+        {/* Compact Editorial Header (subtitle removed — slider tells the story) */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div className="space-y-3">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#00594C] bg-[#00594C]/10 px-3.5 py-1.5 rounded-full">
+              <MapPin className="w-3.5 h-3.5 text-[#D49B38]" />
               4734 LJ Parkway, Ste. 300 · Sugar Land
             </div>
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-espresso">
+            <h2 className="font-serif text-4xl sm:text-4xlxl lg:text-5xlxl leading-[1.06] text-[#3B2314]">
               One counter for the whole table.
-            </h1>
-            <p className="text-base sm:text-lg text-espresso/75 leading-relaxed max-w-xl">
-              {menu.store.tagline}
-            </p>
-
-            {/* 4 Pillar Selector */}
-            <div className="flex flex-wrap gap-2 pt-1">
-              {menu.heroPillars.map((pillar, idx) => (
-                <button
-                  key={pillar.id}
-                  onClick={() => setActivePillar(idx)}
-                  className={`px-4 py-2 rounded-full text-sm font-medium transition ${
-                    activePillar === idx
-                      ? 'bg-espresso text-cream'
-                      : 'bg-white border border-espresso/15 text-espresso/80 hover:border-espresso/40'
-                  }`}
-                >
-                  {pillar.label}
-                </button>
-              ))}
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3 pt-2">
-              <a
-                href={`#${currentPillar.id === 'falooda' ? 'sips' : currentPillar.id}`}
-                className="bg-olive text-cream px-6 py-3 rounded-full text-sm font-semibold hover:bg-olive-dark transition"
-              >
-                Explore {currentPillar.label}
-              </a>
-              <a
-                href={menu.store.mapsUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="px-5 py-3 rounded-full text-sm font-medium border border-espresso/20 hover:border-espresso transition"
-              >
-                Get Directions
-              </a>
-            </div>
+            </h2>
           </div>
 
-          <div className="lg:col-span-6">
-            <div className="relative rounded-[2rem] overflow-hidden bg-espresso/5 aspect-[4/3] shadow-xl">
-              <OptimizedImage
-                src={currentPillar.image}
-                alt={currentPillar.label}
-                priority
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover transition-all duration-500"
-              />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-espresso/90 via-espresso/40 to-transparent p-6 sm:p-8 text-cream">
-                <p className="text-xs uppercase tracking-[0.2em] text-honey font-semibold mb-1">
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            <a
+              href={`#${currentPillar.id === 'falooda' ? 'sips' : currentPillar.id}`}
+              className="bg-[#00594C] text-[#FAF7F2] px-6 py-3 rounded-full text-sm font-semibold hover:bg-[#00453B] transition shadow-sm"
+            >
+              Explore {currentPillar.label}
+            </a>
+            <a
+              href={menu.store.mapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="px-5 py-3 rounded-full text-sm font-semibold border border-[#3B2314]/20 text-[#3B2314] hover:border-[#00594C] hover:text-[#00594C] transition bg-white/70"
+            >
+              Get Directions
+            </a>
+          </div>
+        </div>
+
+        {/* Modern Dumont-Branded Full-Width Showcase Slider */}
+        <div
+          className="group relative w-full rounded-[2rem] overflow-hidden border border-[#00594C]/15 bg-[#00594C] shadow-2xl"
+          onMouseEnter={() => setSliderPaused(true)}
+          onMouseLeave={() => setSliderPaused(false)}
+        >
+          {/* Top Floating Glass Bar: Category Pill & Slide Counter */}
+          <div className="absolute top-4 inset-x-4 sm:top-5 sm:inset-x-6 z-30 flex items-center justify-between pointer-events-none">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#3B2314]/75 backdrop-blur-md text-[#FAF7F2] text-xs font-semibold tracking-wider uppercase border border-white/15">
+              <span className="w-2 h-2 rounded-full bg-[#D49B38]" />
+              {currentPillar.label}
+            </span>
+            <span className="px-3.5 py-1.5 rounded-full bg-[#FAF7F2]/90 backdrop-blur-md text-[#00594C] text-xs font-bold tracking-widest shadow-sm">
+              0{activePillar + 1} / 0{totalSlides}
+            </span>
+          </div>
+
+          {/* Stage: Ambient Blurred Backdrop + Uncropped Crisp Foreground */}
+          <div className="relative w-full h-[300px] sm:h-[440px] lg:h-[520px] overflow-hidden bg-gradient-to-br from-[#00473D] via-[#00594C] to-[#2B1A10]">
+            {menu.heroPillars.map((slide, idx) => {
+              const isActive = idx === activePillar;
+              return (
+                <div
+                  key={`${slide.image}-${idx}`}
+                  className={`absolute inset-0 transition-all duration-700 ease-out ${
+                    isActive
+                      ? 'opacity-100 scale-100 z-10'
+                      : 'opacity-0 scale-[1.03] z-0 pointer-events-none'
+                  }`}
+                >
+                  {/* Soft ambient color-matched backdrop so tall/wide photos look studio-framed */}
+                  <div className="absolute inset-0 overflow-hidden">
+                    <OptimizedImage
+                      src={slide.image}
+                      alt=""
+                      sizes="100vw"
+                      className="object-cover scale-110 blur-2xl opacity-35 saturate-125"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#003B32]/80 via-[#00594C]/30 to-[#3B2314]/30" />
+                  </div>
+
+                  {/* Crisp Full-Picture Foreground (zero cropping) */}
+                  <div className="relative w-full h-full">
+                    <OptimizedImage
+                      src={slide.image}
+                      alt={slide.label}
+                      priority={idx === 0}
+                      sizes="(max-width: 1152px) 100vw, 1152px"
+                      className="object-contain p-4 sm:p-8 drop-shadow-[0_18px_36px_rgba(0,0,0,0.35)]"
+                    />
+                  </div>
+                </div>
+              );
+            })}
+
+            {/* Glassmorphic Prev / Next Controls */}
+            <button
+              type="button"
+              onClick={goPrevSlide}
+              aria-label="Previous slide"
+              className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-[#FAF7F2]/85 hover:bg-[#FAF7F2] backdrop-blur-md text-[#00594C] flex items-center justify-center shadow-lg transition hover:scale-105"
+            >
+              <ChevronLeft className="w-5 h-5" />
+            </button>
+            <button
+              type="button"
+              onClick={goNextSlide}
+              aria-label="Next slide"
+              className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-[#FAF7F2]/85 hover:bg-[#FAF7F2] backdrop-blur-md text-[#00594C] flex items-center justify-center shadow-lg transition hover:scale-105"
+            >
+              <ChevronRight className="w-5 h-5" />
+            </button>
+          </div>
+
+          {/* Modern Bottom Editorial Dock (Dumont Cream + Green + Gold Progress Rail) */}
+          <div className="bg-[#FAF7F2] border-t border-[#00594C]/10 px-5 py-5 sm:px-8 sm:py-6 space-y-5">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+              <div className="space-y-1">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#D49B38] font-bold">
                   {currentPillar.audience}
                 </p>
-                <p className="font-serif text-xl sm:text-2xl leading-snug">
+                <p className="font-serif text-xl sm:text-2xl text-[#3B2314] leading-snug">
                   {currentPillar.caption}
                 </p>
               </div>
+              <a
+                href={`#${currentPillar.id === 'falooda' ? 'sips' : currentPillar.id}`}
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#00594C] hover:text-[#D49B38] transition shrink-0"
+              >
+                View {currentPillar.label} →
+              </a>
+            </div>
+
+            {/* Interactive Story Progress Filmstrip */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              {menu.heroPillars.map((slide, idx) => {
+                const isActive = idx === activePillar;
+                return (
+                  <button
+                    key={`rail-${slide.label}-${idx}`}
+                    type="button"
+                    onClick={() => setActivePillar(idx)}
+                    className={`group/tab text-left rounded-2xl p-2.5 transition border ${
+                      isActive
+                        ? 'bg-[#00594C] text-[#FAF7F2] border-[#00594C] shadow-md'
+                        : 'bg-white text-[#3B2314]/80 border-[#3B2314]/10 hover:border-[#00594C]/40 hover:bg-[#00594C]/5'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between text-[11px] font-semibold mb-2">
+                      <span className="truncate">{slide.label}</span>
+                      <span
+                        className={`text-[10px] font-bold ${
+                          isActive ? 'text-[#D49B38]' : 'text-[#3B2314]/40'
+                        }`}
+                      >
+                        0{idx + 1}
+                      </span>
+                    </div>
+                    {/* Animated Progress Track */}
+                    <div
+                      className={`h-1 w-full rounded-full overflow-hidden ${
+                        isActive ? 'bg-white/20' : 'bg-[#3B2314]/10'
+                      }`}
+                    >
+                      {isActive && (
+                        <div
+                          key={`prog-${activePillar}-${sliderPaused}`}
+                          className={`h-full bg-[#D49B38] rounded-full ${
+                            sliderPaused ? 'w-full' : 'animate-slide-progress'
+                          }`}
+                        />
+                      )}
+                    </div>
+                  </button>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -396,7 +514,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-olive mb-2">
-                Small-Batch Ice Cream &amp; Vegan Sorbets
+                World-Inspired Ice Cream · Unlimited Free Samples
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl text-espresso">
                 Scooped to order on LJ Parkway
