@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import menuData from '@/data/menu.json';
+import { getLiveMenu } from '@/lib/cloverMenu';
 
 interface CartRequestItem {
   id: string;
@@ -25,6 +25,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Cart is empty.' }, { status: 400 });
     }
 
+    const menuData = await getLiveMenu();
     const catalog = new Map(menuData.items.map((item) => [item.id, item]));
     const scoopSizes = new Map(menuData.scoopSizes.map((s) => [s.id, s]));
     const taxRateId = process.env.CLOVER_TAX_RATE_ID;

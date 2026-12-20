@@ -1,6 +1,6 @@
 {
   "store": {
-    "name": "Dumont Creamery & Caf\u00e9 \u2014 Sugar Land",
+    "name": "Dumont Creamery & Café — Sugar Land",
     "shortName": "Dumont Sugar Land",
     "tagline": "Small-batch world ice cream, shade-grown Karafa espresso, ceremonial matcha, boba & royal falooda.",
     "address": "4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479",
@@ -11,16 +11,16 @@
     "taxRateCloverUnits": 825000,
     "hours": [
       {
-        "days": "Mon \u2013 Thu",
-        "time": "12:00 PM \u2013 10:00 PM"
+        "days": "Mon – Thu",
+        "time": "12:00 PM – 10:00 PM"
       },
       {
-        "days": "Fri \u2013 Sat",
-        "time": "12:00 PM \u2013 11:00 PM"
+        "days": "Fri – Sat",
+        "time": "12:00 PM – 11:00 PM"
       },
       {
         "days": "Sunday",
-        "time": "12:00 PM \u2013 10:00 PM"
+        "time": "12:00 PM – 10:00 PM"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "id": "scoops",
       "label": "Scoops",
       "audience": "For the kid in you.",
-      "caption": "20+ global & classic small-batch scoops, plus dairy-free plant-based sorbets.",
+      "caption": "30 global & classic small-batch scoops, plus dairy-free plant-based sorbets.",
       "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=1200&q=80"
     },
     {
@@ -94,25 +94,57 @@
     },
     {
       "step": 1,
-      "title": "House Fruit Pur\u00e9e",
+      "title": "House Fruit Purée",
       "detail": "Real crushed strawberry, mango, or ube cream layered cleanly at the base."
     }
   ],
   "items": [
     {
-      "id": "scoop-biscoff",
+      "id": "scoop-kheer",
       "category": "scoops",
       "subcategory": "World Flavors",
-      "name": "Biscoff Cookie Butter",
-      "origin": "Inspired by Belgium",
+      "name": "Kheer",
+      "origin": "Inspired by South Asia",
       "priceCents": 479,
-      "description": "Velvety sweet cream folded with caramelized speculoos spread and crisp toasted Biscoff crumbles in every spoonful.",
+      "description": "Inspired by the traditional Indian dessert, this flavor combines the creamy richness of rice pudding with subtle notes of cardamom, saffron, and crunchy almond slivers, giving you a nostalgic taste of festivities.",
       "dietary": [
+        "Gluten Free",
+        "Contains Nuts"
+      ],
+      "image": "/images/ice-creams/KHEER.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-birthday-cake",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Birthday Cake",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Celebrate every day with this fun and festive flavor! A swirl of fluffy vanilla cake ice cream packed with colorful sprinkles and rich buttercream frosting—perfect for any occasion.",
+      "dietary": [
+        "Contains Egg",
         "Contains Soy",
         "Contains Wheat"
       ],
-      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
+      "image": "/images/ice-creams/BIRTHDAY.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-strawberry-chunks",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Strawberry Chunks",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Creamy ice cream folded with juicy, ripe strawberry pieces for a bright, fruity burst in every scoop.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/STRAWBERRY.jpg",
+      "featured": false,
       "inStock": true
     },
     {
@@ -122,44 +154,59 @@
       "name": "Hokey Pokey",
       "origin": "Inspired by New Zealand",
       "priceCents": 479,
-      "description": "Silky vanilla bean ice cream studded with golden honeycomb toffee nuggets that melt into a crisp caramel snap.",
+      "description": "A New Zealand classic, this flavor combines velvety vanilla ice cream with crunchy honey combs, creating a contrast of textures that's truly irresistible.",
       "dietary": [
         "Gluten Free",
         "Contains Soy"
       ],
-      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/Hockeypokey.jpg",
       "featured": true,
       "inStock": true
     },
     {
-      "id": "scoop-filter-coffee",
+      "id": "scoop-mango",
       "category": "scoops",
       "subcategory": "World Flavors",
-      "name": "Madras Filter Coffee",
-      "origin": "Inspired by South India",
+      "name": "Mango",
+      "origin": "Tropical Favorite",
       "priceCents": 479,
-      "description": "Slow-steeped dark roast and chicory decoction churned into rich cream for an unmistakable South Indian caf\u00e9 finish.",
+      "description": "Bursting with the tropical goodness of ripe mangoes, this flavor is a refreshing, fruity treat that transports you to sunny beaches with every scoop.",
       "dietary": [
         "Gluten Free"
       ],
-      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/Mango.png",
       "featured": true,
       "inStock": true
     },
     {
-      "id": "scoop-kheer",
+      "id": "scoop-vanilla",
       "category": "scoops",
-      "subcategory": "World Flavors",
-      "name": "Royal Kheer",
-      "origin": "Inspired by South Asia",
+      "subcategory": "Classics",
+      "name": "Vanilla",
+      "origin": "House Classic",
       "priceCents": 479,
-      "description": "Slow-simmered saffron and green cardamom sweet cream finished with toasted almond slivers.",
+      "description": "Classic and timeless, Dumont’s Vanilla is made with the finest vanilla beans for a smooth and creamy flavor that never goes out of style. Perfect on its own or as a base for creative pairings.",
       "dietary": [
-        "Gluten Free",
-        "Contains Nuts"
+        "Gluten Free"
       ],
-      "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
+      "image": "/images/ice-creams/VANILLA.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-oreo-caramel-fudge",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Oreo Caramel Fudge",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Indulge in the perfect marriage of crunchy Oreo cookies, rich caramel swirls, and smooth fudge chunks, all wrapped in velvety ice cream for a decadent treat.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/OREO.jpg",
+      "featured": false,
       "inStock": true
     },
     {
@@ -169,27 +216,89 @@
       "name": "Raspberry Mascarpone",
       "origin": "Inspired by Italy",
       "priceCents": 479,
-      "description": "Lush Italian mascarpone cream rippled with bright, tart red raspberry compote for a balanced, pastry-shop scoop.",
+      "description": "Tangy raspberries meet the creamy luxury of mascarpone cheese in this sophisticated flavor that’s both rich and refreshing. Perfect for those with refined tastes.",
       "dietary": [
         "Gluten Free"
       ],
-      "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/Rasberry.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-la-ferrero",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "La Ferrero",
+      "origin": "Inspired by Italy",
+      "priceCents": 479,
+      "description": "Inspired by the luxurious Ferrero Rocher, this flavor combines hazelnut ice cream with crunchy chocolate-covered hazelnuts for a nutty, indulgent experience.",
+      "dietary": [
+        "Contains Egg",
+        "Contains Nuts",
+        "Contains Soy"
+      ],
+      "image": "/images/ice-creams/FERRERO.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-biscoff",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Biscoff",
+      "origin": "Inspired by Belgium",
+      "priceCents": 479,
+      "description": "Creamy ice cream swirled with rich Biscoff spread and studded with chunks of caramelized Biscoff cookies, creating the ultimate crunchy, cinnamon-spiced delight in every bite.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/biscoff.png",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-mint-choco-chip",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Mint Choco Chip",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Cool, refreshing mint ice cream with generous chunks of rich chocolate creates the perfect balance of crisp and creamy in this crowd-pleasing classic.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/MINT_CHOC.jpg",
       "featured": false,
       "inStock": true
     },
     {
-      "id": "scoop-la-ferraro",
+      "id": "scoop-dumont-chocolate",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Dumont Chocolate",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Pure indulgence awaits in every bite of this rich and decadent chocolate ice cream. Made with the finest cocoa, it’s a chocolate lover’s dream.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/dumontChocolate.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-salted-caramel",
       "category": "scoops",
       "subcategory": "World Flavors",
-      "name": "La Ferraro",
-      "origin": "Inspired by Italy",
+      "name": "Salted Caramel",
+      "origin": "Inspired by France",
       "priceCents": 479,
-      "description": "Roasted Piedmont-style hazelnut chocolate ice cream layered with crisp cocoa-hazelnut crunch.",
+      "description": "The perfect balance of sweet and savory, this creamy caramel ice cream is infused with a hint of sea salt, offering a rich, buttery flavor that melts in your mouth.",
       "dietary": [
-        "Contains Nuts",
-        "Contains Soy"
+        "Gluten Free"
       ],
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/SALTED.jpg",
       "featured": false,
       "inStock": true
     },
@@ -200,92 +309,266 @@
       "name": "Mint Basil Sorbet",
       "origin": "Plant-Based Sorbet",
       "priceCents": 479,
-      "description": "100% plant-based, dairy-free sorbet infused with crisp garden mint and sweet basil \u2014 ultra-clean and refreshing.",
+      "description": "A refreshing blend of cool mint and aromatic basil, this sorbet is light, fragrant, and the perfect palate cleanser or summer treat.",
       "dietary": [
         "Dairy Free",
         "Vegan",
         "Gluten Free"
       ],
-      "image": "https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?auto=format&fit=crop&w=800&q=80",
-      "featured": false,
+      "image": "/images/ice-creams/MINT_BASIL.jpg",
+      "featured": true,
       "inStock": true
     },
     {
-      "id": "scoop-mango-sorbet",
+      "id": "scoop-filter-coffee",
       "category": "scoops",
       "subcategory": "World Flavors",
-      "name": "Alphonso Mango Sorbet",
-      "origin": "Plant-Based Sorbet",
+      "name": "Filter Coffee",
+      "origin": "Inspired by South India",
       "priceCents": 479,
-      "description": "Sun-ripened tropical mango pur\u00e9e spun into a velvety, 100% dairy-free sorbet with bright citrus notes.",
+      "description": "Bold, aromatic coffee ice cream inspired by traditional South Indian filter coffee. Rich, smooth, and full of flavor, this one’s for true coffee lovers.",
       "dietary": [
-        "Dairy Free",
-        "Vegan",
         "Gluten Free"
       ],
-      "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/FilterCOFFEE.jpg",
       "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "scoop-ube",
-      "category": "scoops",
-      "subcategory": "Classics",
-      "name": "Purple Ube",
-      "origin": "Seasonal Favorite",
-      "priceCents": 479,
-      "description": "Naturally vibrant purple yam ice cream with mellow toasted-vanilla and nutty pistachio-like warmth.",
-      "dietary": [
-        "Gluten Free"
-      ],
-      "image": "https://images.unsplash.com/photo-1534706936160-d5ee67737249?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "scoop-dumont-chocolate",
-      "category": "scoops",
-      "subcategory": "Classics",
-      "name": "Dumont Dark Chocolate",
-      "origin": "House Classic",
-      "priceCents": 479,
-      "description": "Deep, slow-cooked single-origin cocoa churned into an unapologetically rich, velvety dark chocolate scoop.",
-      "dietary": [
-        "Gluten Free"
-      ],
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
-      "featured": false,
       "inStock": true
     },
     {
       "id": "scoop-butterscotch",
       "category": "scoops",
-      "subcategory": "Classics",
-      "name": "Crunchy Butterscotch",
-      "origin": "House Classic",
+      "subcategory": "World Flavors",
+      "name": "Butterscotch",
+      "origin": "House Favorite",
       "priceCents": 479,
-      "description": "Brown-butter caramel ice cream packed with golden cashew-toffee praline bits for a nostalgic crunch.",
+      "description": "A classic favorite, this creamy butterscotch ice cream is studded with crunchy toffee pieces, offering a delightful mix of sweet and buttery flavors.",
       "dietary": [
         "Gluten Free",
         "Contains Nuts"
       ],
-      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/Butterscotch.jpg",
       "featured": false,
       "inStock": true
     },
     {
-      "id": "scoop-oreo-caramel",
+      "id": "scoop-festive-cake",
       "category": "scoops",
       "subcategory": "Classics",
-      "name": "Oreo Caramel Fudge",
+      "name": "Festive Cake",
+      "origin": "Seasonal Classic",
+      "priceCents": 479,
+      "description": "Celebrate the season with this holiday-inspired flavor, blending creamy vanilla with rich chocolate mixed into honey and chocolate cake, for a warm and comforting treat in every scoop.",
+      "dietary": [
+        "Contains Egg",
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/FestiveCake.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-lucky-charms",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Lucky Charms",
+      "origin": "American Classic",
+      "priceCents": 479,
+      "description": "A magical mix of sweet cereal milk ice cream and colorful marshmallow bits, this whimsical flavor brings out the kid in everyone with every spoonful.",
+      "dietary": [
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/CHARMS.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-choco-chip-cookie",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Choco Chip Cookie",
+      "origin": "American Classic",
+      "priceCents": 479,
+      "description": "A nostalgic flavor that captures the joy of freshly baked chocolate chip cookies. Creamy vanilla ice cream is swirled with chunks of soft, buttery cookies and rich chocolate chips, creating a perfect harmony of textures and sweetness in every bite.",
+      "dietary": [
+        "Contains Egg",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/CHOC_COOKIE.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-cookies-snow",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Cookies & Snow",
       "origin": "House Classic",
       "priceCents": 479,
-      "description": "Crushed dark chocolate sandwich cookies swirled with salted caramel ribbons and fudge chunks.",
+      "description": "A timeless classic reimagined with creamy vanilla ice cream blended with generous chunks of Oreo cookies. Each scoop is a delightful mix of smooth creaminess and crunchy chocolate cookie goodness, perfect for indulging your sweet tooth.",
       "dietary": [
         "Contains Soy",
         "Contains Wheat"
       ],
-      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/ice-creams/COOKIE_SNOW.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-chocolate-mudslide",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Chocolate Mudslide",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "A chocolate lover’s paradise, this indulgent creation combines velvety dark chocolate ice cream with ribbons of rich chocolate fudge and decadent chunks of moist, chocolate biscuits. Every spoonful is an intense, chocolaty adventure that’s pure decadence.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/CHOCOLATEMUD.png",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-hazelnut-brownie",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Hazelnut Brownie",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "A harmonious pairing of nutty and chocolaty indulgence, this flavor features creamy hazelnut ice cream swirled with rich chocolate ribbons and studded with chunks of gooey brownie. A delightful combination of textures and flavors in every bite.",
+      "dietary": [
+        "Contains Egg",
+        "Contains Nuts",
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/Hazelnut.png",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-sitaphal",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Sitaphal",
+      "origin": "Inspired by South Asia",
+      "priceCents": 479,
+      "description": "A tropical treasure, this creamy ice cream is crafted with the pulp of ripe sitaphal, also known as custard apple. Its natural sweetness and velvety texture create a flavor that’s both exotic and comforting.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/sitaphal.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-red-guava",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Red Guava",
+      "origin": "Tropical Favorite",
+      "priceCents": 479,
+      "description": "A vibrant tribute to tropical fruit, this ice cream features the sweet and tangy essence of red guava. With its refreshing flavor and delicate texture, it’s a mouthwatering escape to warmer climates.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/Red Guava.png",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-caramelized-pineapple",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Caramelized Pineapple",
+      "origin": "Tropical Favorite",
+      "priceCents": 479,
+      "description": "A tropical indulgence that blends juicy pineapple chunks caramelized to perfection for a smoky, slightly tangy sweetness. Swirled into a creamy ice cream base, it’s a delightful balance of fruity and toasty notes.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/CaramelizedPinapple.png",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-ube",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Ube",
+      "origin": "Inspired by the Philippines",
+      "priceCents": 479,
+      "description": "A creamy, dreamy scoop inspired by the Philippines, made with real ube and known for its nutty vanilla notes and gentle sweetness. Smooth, vibrant, and comfortingly indulgent, this globally loved flavour gets a modern Dumont twist.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/ube.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-mandarin-orange-sorbet",
+      "category": "scoops",
+      "subcategory": "World Flavors",
+      "name": "Mandarin Orange Sorbet",
+      "origin": "Plant-Based Sorbet",
+      "priceCents": 479,
+      "description": "A bright and tangy sorbet made with the freshest mandarin oranges, capturing their juicy sweetness and zesty citrus notes. Perfectly refreshing, this flavor offers a burst of sunshine in every bite.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/Mandarin.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "scoop-circus-animals",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Circus Animals",
+      "origin": "American Classic",
+      "priceCents": 479,
+      "description": "A nostalgic cake-batter-style scoop mixed with frosted animal cookies and rainbow sprinkles.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/Circus.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-classic-chocolate",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Classic Chocolate",
+      "origin": "House Classic",
+      "priceCents": 479,
+      "description": "Pure indulgence awaits in every bite of this rich and decadent chocolate ice cream. Made with the finest cocoa, it’s a chocolate lover’s dream.",
+      "dietary": [
+        "Gluten Free"
+      ],
+      "image": "/images/ice-creams/classic.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "scoop-grasshopper-pie",
+      "category": "scoops",
+      "subcategory": "Classics",
+      "name": "Grasshopper Pie",
+      "origin": "American Classic",
+      "priceCents": 479,
+      "description": "Cool mint paired with chocolate cookie crumbles and chocolate chips.",
+      "dietary": [
+        "Contains Soy",
+        "Contains Wheat"
+      ],
+      "image": "/images/ice-creams/Grasshopper.jpg",
       "featured": false,
       "inStock": true
     },
@@ -342,7 +625,7 @@
       "name": "Iced Kheer Affogato Latte",
       "origin": "Sugar Land Favorite",
       "priceCents": 625,
-      "description": "Two scoops of our Royal Kheer ice cream blended with bold Karafa espresso and chilled milk \u2014 creamy, spiced, and unforgettable.",
+      "description": "Two scoops of our Royal Kheer ice cream blended with bold Karafa espresso and chilled milk — creamy, spiced, and unforgettable.",
       "dietary": [
         "Iced Only",
         "Contains Nuts"
@@ -373,7 +656,7 @@
       "name": "Strawberry Matcha Latte",
       "origin": "4-Layer Signature",
       "priceCents": 595,
-      "description": "House strawberry pur\u00e9e, chilled oat milk, hand-whisked ceremonial matcha, and strawberry cold foam.",
+      "description": "House strawberry purée, chilled oat milk, hand-whisked ceremonial matcha, and strawberry cold foam.",
       "dietary": [
         "Iced",
         "Dairy-Free Option"
@@ -465,7 +748,7 @@
       "name": "Sugar Land Mangonada",
       "origin": "Sweet & Tangy",
       "priceCents": 675,
-      "description": "Icy ripe mango slush swirled with tangy chamoy, dusted with Taj\u00edn chili-lime, and topped with mango chunks.",
+      "description": "Icy ripe mango slush swirled with tangy chamoy, dusted with Tajín chili-lime, and topped with mango chunks.",
       "dietary": [
         "Dairy Free",
         "Vegan",
@@ -523,12 +806,12 @@
   ],
   "faqs": [
     {
-      "q": "Where is Dumont Creamery & Caf\u00e9 located in Sugar Land?",
-      "a": "We are located at 4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479 \u2014 with easy parking and seating for families, coffee dates, and late-night dessert runs."
+      "q": "Where is Dumont Creamery & Café located in Sugar Land?",
+      "a": "We are located at 4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479 — with easy parking and seating for families, coffee dates, and late-night dessert runs."
     },
     {
       "q": "Can we sample ice cream flavors before ordering?",
-      "a": "Always! Ask our team at the counter to taste any flavor \u2014 from Royal Kheer and Hokey Pokey to our dairy-free sorbets \u2014 before you decide."
+      "a": "Always! Ask our team at the counter to taste any flavor — from Royal Kheer and Hokey Pokey to our dairy-free sorbets — before you decide."
     },
     {
       "q": "Do you offer dairy-free, vegan, or gluten-free options?",

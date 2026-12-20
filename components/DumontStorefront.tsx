@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
+import Image from 'next/image';
 import {
   ShoppingBag,
   Sparkles,
@@ -16,6 +17,7 @@ import {
   ExternalLink,
   Check,
   Leaf,
+  Maximize2,
 } from 'lucide-react';
 import { createCloverCheckout } from '@/lib/checkout';
 
@@ -71,6 +73,46 @@ interface CartEntry {
 
 const formatMoney = (cents: number) => `$${(cents / 100).toFixed(2)}`;
 
+function OptimizedImage({
+  src,
+  alt,
+  sizes,
+  priority = false,
+  className = '',
+}: {
+  src: string;
+  alt: string;
+  sizes: string;
+  priority?: boolean;
+  className?: string;
+}) {
+  const canOptimize =
+    src.startsWith('/') || src.startsWith('https://images.unsplash.com/');
+
+  if (!canOptimize) {
+    return (
+      <img
+        src={src}
+        alt={alt}
+        loading={priority ? 'eager' : 'lazy'}
+        className={`absolute inset-0 w-full h-full ${className}`}
+      />
+    );
+  }
+
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      fill
+      sizes={sizes}
+      priority={priority}
+      quality={80}
+      className={className}
+    />
+  );
+}
+
 export default function DumontStorefront({ initialMenu }: { initialMenu: MenuData }) {
   const [menu, setMenu] = useState<MenuData>(initialMenu);
   const [activePillar, setActivePillar] = useState(0);
@@ -83,6 +125,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
   const [sipsTab, setSipsTab] = useState<string>('Boba Milk Tea');
   const [activeMatchaStep, setActiveMatchaStep] = useState<number>(4);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const [detailItem, setDetailItem] = useState<MenuItem | null>(null);
 
   // Cart & Checkout state
   const [cart, setCart] = useState<CartEntry[]>([]);
@@ -327,10 +370,12 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
 
           <div className="lg:col-span-6">
             <div className="relative rounded-[2rem] overflow-hidden bg-espresso/5 aspect-[4/3] shadow-xl">
-              <img
+              <OptimizedImage
                 src={currentPillar.image}
                 alt={currentPillar.label}
-                className="w-full h-full object-cover transition-all duration-500"
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover transition-all duration-500"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-espresso/90 via-espresso/40 to-transparent p-6 sm:p-8 text-cream">
                 <p className="text-xs uppercase tracking-[0.2em] text-honey font-semibold mb-1">
@@ -402,32 +447,42 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           {/* Active Scoop Spotlight + Flavor Grid */}
           {activeScoop && (
             <div className="grid lg:grid-cols-12 gap-8 items-start">
-              <div className="lg:col-span-5 bg-cream rounded-3xl overflow-hidden border border-espresso/10 sticky top-24">
-                <div className="aspect-[4/3] overflow-hidden">
-                  <img
+              <div className="lg:col-span-6 bg-cream rounded-3xl overflow-hidden border border-espresso/10 sticky top-24 shadow-sm">
+                <button
+                  type="button"
+                  onClick={() => setDetailItem(activeScoop)}
+                  className="group relative block w-full aspect-[4/4] sm:aspect-[5/4] overflow-hidden bg-[#F3EDE3] text-left"
+                  title="Open full product panel"
+                >
+                  <OptimizedImage
                     src={activeScoop.image}
                     alt={activeScoop.name}
-                    className="w-full h-full object-cover"
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.02]"
                   />
-                </div>
-                <div className="p-6 space-y-4">
+                  <span className="absolute top-3 right-3 inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-xs text-espresso text-xs font-semibold px-3 py-1.5 rounded-full shadow-sm">
+                    <Maximize2 className="w-3.5 h-3.5 text-olive" />
+                    Full View
+                  </span>
+                </button>
+                <div className="p-6 sm:p-7 space-y-4">
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <p className="text-xs uppercase tracking-widest text-olive font-semibold">
                         {activeScoop.origin}
                       </p>
-                      <h3 className="font-serif text-2xl text-espresso mt-1">
+                      <h3 className="font-serif text-2xl sm:text-3xl text-espresso mt-1">
                         {activeScoop.name}
                       </h3>
                     </div>
-                    <span className="font-semibold text-olive">
+                    <span className="text-lg font-semibold text-olive shrink-0">
                       {formatMoney(
                         menu.scoopSizes.find((s) => s.id === selectedScoopSize)?.priceCents ||
                           activeScoop.priceCents
                       )}
                     </span>
                   </div>
-                  <p className="text-sm text-espresso/75 leading-relaxed">
+                  <p className="text-sm sm:text-base text-espresso/80 leading-relaxed">
                     {activeScoop.description}
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -440,17 +495,26 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
                       </span>
                     ))}
                   </div>
-                  <button
-                    onClick={() => addToCart(activeScoop, { sizeId: selectedScoopSize })}
-                    className="w-full bg-olive text-cream py-3 rounded-full text-sm font-semibold hover:bg-olive-dark transition flex items-center justify-center gap-2"
-                  >
-                    <Plus className="w-4 h-4" />
-                    Add to Order
-                  </button>
+                  <div className="flex gap-2.5 pt-1">
+                    <button
+                      onClick={() => addToCart(activeScoop, { sizeId: selectedScoopSize })}
+                      className="flex-1 bg-olive text-cream py-3.5 rounded-full text-sm font-semibold hover:bg-olive-dark transition flex items-center justify-center gap-2"
+                    >
+                      <Plus className="w-4 h-4" />
+                      Add to Order
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setDetailItem(activeScoop)}
+                      className="px-4 py-3.5 rounded-full border border-espresso/15 bg-white text-espresso text-xs font-semibold hover:border-olive hover:text-olive transition"
+                    >
+                      Details
+                    </button>
+                  </div>
                 </div>
               </div>
 
-              <div className="lg:col-span-7 grid sm:grid-cols-2 gap-3">
+              <div className="lg:col-span-6 grid sm:grid-cols-2 gap-3">
                 {scoops.map((scoop) => {
                   const isSelected = scoop.id === activeScoop.id;
                   return (
@@ -463,11 +527,14 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
                           : 'border-espresso/10 bg-cream/40 hover:bg-cream'
                       }`}
                     >
-                      <img
-                        src={scoop.image}
-                        alt={scoop.name}
-                        className="w-14 h-14 rounded-xl object-cover shrink-0"
-                      />
+                      <div className="relative w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-espresso/5">
+                        <OptimizedImage
+                          src={scoop.image}
+                          alt={scoop.name}
+                          sizes="56px"
+                          className="object-cover"
+                        />
+                      </div>
                       <div className="min-w-0">
                         <p className="font-serif text-base font-medium text-espresso truncate">
                           {scoop.name}
@@ -534,11 +601,14 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
                 key={drink.id}
                 className="bg-cream text-espresso rounded-3xl overflow-hidden flex flex-col justify-between"
               >
-                <img
-                  src={drink.image}
-                  alt={drink.name}
-                  className="w-full h-40 object-cover"
-                />
+                <div className="relative w-full h-40 overflow-hidden bg-espresso/5">
+                  <OptimizedImage
+                    src={drink.image}
+                    alt={drink.name}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover"
+                  />
+                </div>
                 <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex justify-between items-start gap-2">
@@ -597,7 +667,14 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
                 key={drink.id}
                 className="bg-cream/60 border border-espresso/10 rounded-3xl overflow-hidden flex flex-col justify-between hover:shadow-md transition"
               >
-                <img src={drink.image} alt={drink.name} className="w-full h-48 object-cover" />
+                <div className="relative w-full h-48 overflow-hidden bg-espresso/5">
+                  <OptimizedImage
+                    src={drink.image}
+                    alt={drink.name}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover"
+                  />
+                </div>
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                   <div>
                     <div className="flex items-start justify-between gap-2">
@@ -663,7 +740,14 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
               key={drink.id}
               className="bg-white border border-espresso/10 rounded-3xl overflow-hidden flex flex-col justify-between"
             >
-              <img src={drink.image} alt={drink.name} className="w-full h-48 object-cover" />
+              <div className="relative w-full h-48 overflow-hidden bg-espresso/5">
+                <OptimizedImage
+                  src={drink.image}
+                  alt={drink.name}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover"
+                />
+              </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div>
                   <div className="flex items-start justify-between gap-2">
@@ -918,6 +1002,108 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
                 )}
               </div>
             )}
+          </div>
+        </div>
+      )}
+
+      {/* Full-Picture Product Detail Panel */}
+      {detailItem && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-xs"
+          onClick={() => setDetailItem(null)}
+        >
+          <div
+            className="bg-cream rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-espresso/10 grid md:grid-cols-12 max-h-[90vh]"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="md:col-span-6 relative min-h-[280px] sm:min-h-[360px] bg-[#F3EDE3]">
+              <OptimizedImage
+                src={detailItem.image}
+                alt={detailItem.name}
+                sizes="(max-width: 768px) 100vw, 400px"
+                className="object-contain p-4"
+              />
+            </div>
+            <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto space-y-5 bg-white">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <p className="text-xs uppercase tracking-widest text-olive font-semibold">
+                      {detailItem.origin}
+                    </p>
+                    <h3 className="font-serif text-2xl sm:text-3xl text-espresso mt-1">
+                      {detailItem.name}
+                    </h3>
+                  </div>
+                  <button
+                    onClick={() => setDetailItem(null)}
+                    className="p-1.5 rounded-full hover:bg-cream text-espresso/70"
+                    aria-label="Close product panel"
+                  >
+                    <X className="w-5 h-5" />
+                  </button>
+                </div>
+
+                <p className="text-sm sm:text-base text-espresso/80 leading-relaxed">
+                  {detailItem.description}
+                </p>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {detailItem.dietary.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-xs font-medium px-3 py-1 rounded-full bg-cream border border-espresso/10 text-espresso/80"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                {detailItem.category === 'scoops' && (
+                  <div className="space-y-2 pt-1">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-espresso/60">
+                      Choose Size
+                    </p>
+                    <div className="grid grid-cols-2 gap-2">
+                      {menu.scoopSizes.map((size) => (
+                        <button
+                          key={size.id}
+                          type="button"
+                          onClick={() => setSelectedScoopSize(size.id)}
+                          className={`px-3 py-2 rounded-xl text-xs font-semibold border transition text-left ${
+                            selectedScoopSize === size.id
+                              ? 'border-olive bg-olive-light text-olive'
+                              : 'border-espresso/10 bg-cream/50 text-espresso/80 hover:border-espresso/30'
+                          }`}
+                        >
+                          <div>{size.label}</div>
+                          <div className="text-olive mt-0.5">{formatMoney(size.priceCents)}</div>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+
+              <button
+                onClick={() => {
+                  addToCart(detailItem, {
+                    sizeId: detailItem.category === 'scoops' ? selectedScoopSize : undefined,
+                  });
+                  setDetailItem(null);
+                }}
+                className="w-full bg-olive text-cream py-3.5 rounded-full text-sm font-semibold hover:bg-olive-dark transition flex items-center justify-center gap-2"
+              >
+                <Plus className="w-4 h-4" />
+                Add to Order ·{' '}
+                {formatMoney(
+                  detailItem.category === 'scoops'
+                    ? menu.scoopSizes.find((s) => s.id === selectedScoopSize)?.priceCents ||
+                        detailItem.priceCents
+                    : detailItem.priceCents
+                )}
+              </button>
+            </div>
           </div>
         </div>
       )}
