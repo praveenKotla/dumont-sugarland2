@@ -593,32 +593,130 @@
       "inStock": true
     },
     {
-      "id": "boba-tiger-stripes",
+      "id": "boba-classic-milk-tea",
       "category": "sips",
       "subcategory": "Boba Milk Tea",
-      "name": "Tiger Stripes Brown Sugar",
+      "name": "Classic Milk Tea",
       "origin": "With Chewy Boba",
-      "priceCents": 675,
-      "description": "Warm brown sugar tapioca pearls swirled along the cup with fresh chilled milk and velvety cream cap.",
+      "priceCents": 0,
+      "description": "A traditional and creamy milk tea experience, featuring a harmonious blend of golden milk tea served with boba for a delightful chewiness.",
       "dietary": [
-        "Caffeine Free Option"
+        "Iced",
+        "With Boba"
       ],
-      "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/MilkTeas/Classic Milk Tea.jpg",
       "featured": true,
       "inStock": true
     },
     {
-      "id": "boba-thai-tea",
+      "id": "boba-dirty-mad-tea",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Dirty Mad Tea",
+      "origin": "With Chewy Boba",
+      "priceCents": 0,
+      "description": "An adventurous milk tea experience, featuring our Regular Milk Tea with a decorative swirl of dark brown sugar sauce along the glass, complete with boba.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/MilkTeas/dirty-mad-tea.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "boba-horchata-milk-tea",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Horchata Milk Tea",
+      "origin": "With Chewy Boba",
+      "priceCents": 0,
+      "description": "Horchata Milk Tea is a rich, creamy milk tea infused with sweet, warm horchata flavors, topped with a sprinkle of cinnamon sugar, and served with chewy boba pearls.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/MilkTeas/horchata-milk-tea.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "boba-matcha-milk-tea",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Matcha Milk Tea",
+      "origin": "With Chewy Boba",
+      "priceCents": 0,
+      "description": "A vibrant and earthy milk tea, featuring the distinct taste of matcha blended into a smooth and creamy texture. It's often complemented by chewy boba.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/MilkTeas/Matcha Milk Tea.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "boba-taro-milk-tea",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Taro Milk Tea",
+      "origin": "With Chewy Boba",
+      "priceCents": 0,
+      "description": "Indulge in our velvety Taro Milk Tea, a creamy blend with the distinctive, sweet, and nutty flavor of taro. This delightful drink is typically served with chewy boba.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/MilkTeas/Taro milk tea.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "boba-thai-milk-tea",
       "category": "sips",
       "subcategory": "Boba Milk Tea",
       "name": "Thai Milk Tea",
       "origin": "With Chewy Boba",
-      "priceCents": 675,
-      "description": "Slow-brewed spiced Thai black tea poured over condensed milk and house-simmered tapioca pearls.",
+      "priceCents": 0,
+      "description": "Exotic, creamy, and irresistibly smooth — our Thai Milk Tea is a crowd favorite for a reason. Made with authentic Thai tea leaves slow-brewed to perfection, it carries a rich, malty flavor with subtle hints of spice and vanilla. Blended with silky milk and just the right touch of sweetness, it's as bold as it is comforting. Served chilled over ice, this orange-hued beauty is the perfect balance of strong tea and velvety cream — an unforgettable sip that keeps you coming back for more.",
       "dietary": [
-        "Contains Dairy"
+        "Iced",
+        "With Boba"
       ],
-      "image": "https://images.unsplash.com/photo-1525803377221-4f6ccdaa5133?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/MilkTeas/THAI_TEA.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "boba-tiger-stripes",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "Tiger Stripes",
+      "origin": "With Chewy Boba",
+      "priceCents": 0,
+      "description": "A bold and exotic milk tea, combining the robust flavor of Thai Tea with the unique texture of coffee jelly.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/MilkTeas/Tiger Stripes.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "boba-white-peach-green-milk-tea",
+      "category": "sips",
+      "subcategory": "Boba Milk Tea",
+      "name": "White Peach Green Milk Tea",
+      "origin": "With Chewy Boba",
+      "priceCents": 0,
+      "description": "A refreshing and fruity milk tea, combining the delicate taste of white peach green tea with creamy notes, served with boba.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/MilkTeas/Classic_White Peach Milk Tea.jpg",
       "featured": false,
       "inStock": true
     },
