@@ -2,7 +2,7 @@
   "store": {
     "name": "Dumont Creamery & Café — Sugar Land",
     "shortName": "Dumont Sugar Land",
-    "tagline": "World-inspired ice cream with unlimited samples, shade-grown Karafa espresso, ceremonial matcha, boba & royal falooda.",
+    "tagline": "Small-batch world ice cream, shade-grown Karafa espresso, ceremonial matcha, boba & royal falooda.",
     "address": "4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479",
     "mapsUrl": "https://maps.google.com/?q=4734+LJ+Parkway+Ste+300+Sugar+Land+TX+77479",
     "phone": "(281) 555-0199",
@@ -28,50 +28,30 @@
     {
       "id": "scoops",
       "label": "Scoops",
-      "audience": "Unlimited Samples · For the kid in you.",
-      "caption": "30+ world-inspired & classic ice cream flavors plus vegan sorbets — sample as many as you like.",
-      "image": "/images/hero/ice-cream-cones.webp",
-      "objectPosition": "object-center"
-    },
-    {
-      "id": "scoops",
-      "label": "World Flavors",
-      "audience": "Try Before You Scoop.",
-      "caption": "From Royal Kheer and Biscoff to Hokey Pokey — enjoy unlimited free samples at our Sugar Land counter.",
-      "image": "/images/hero/ice-cream-bowls.webp",
-      "objectPosition": "object-center"
+      "audience": "For the kid in you.",
+      "caption": "30 global & classic small-batch scoops, plus dairy-free plant-based sorbets.",
+      "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": "coffee",
-      "label": "Coffee & Matcha",
+      "label": "Coffee",
       "audience": "For the grown-up in you.",
-      "caption": "Shade-grown Karafa espresso pulled fresh on our La Marzocco, plus hand-whisked ceremonial matcha.",
-      "image": "/images/hero/coffee-matcha.webp",
-      "objectPosition": "object-center"
+      "caption": "Shade-grown Karafa espresso pulled fresh on our La Marzocco, hot or iced.",
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": "sips",
-      "label": "Boba & Slushes",
+      "label": "Boba",
       "audience": "For the teen in you.",
-      "caption": "Purple Patch taro, tangy Sugar Land Mangonada, and Dirty Mad Tea crafted fresh with chewy boba.",
-      "image": "/images/hero/mangonada-boba.webp",
-      "objectPosition": "object-center"
+      "caption": "Brewed milk teas, bright fruit teas, and house-cooked chewy tapioca pearls.",
+      "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "sips",
-      "label": "Fruit Teas",
-      "audience": "Bright & Refreshing.",
-      "caption": "Crisp brewed fruit teas over ice loaded with strawberry popping boba and rainbow jelly.",
-      "image": "/images/hero/fruit-teas.webp",
-      "objectPosition": "object-center"
-    },
-    {
-      "id": "sips",
-      "label": "Milk Teas",
-      "audience": "House-Cooked Pearls.",
-      "caption": "Thai Milk Tea, Matcha Milk Tea, and Tiger Stripes poured over warm brown sugar tapioca pearls.",
-      "image": "/images/hero/tiger-stripes.webp",
-      "objectPosition": "object-[center_65%]"
+      "id": "falooda",
+      "label": "Falooda",
+      "audience": "For the whole table.",
+      "caption": "Layered South Asian dessert drinks with basil seeds, vermicelli, roasted nuts & ice cream.",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "scoopSizes": [

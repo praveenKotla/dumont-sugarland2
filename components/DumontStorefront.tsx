@@ -159,7 +159,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
     scoops.find((s) => s.id === selectedScoopId) || scoops[0] || menu.items[0];
 
   const coffees = useMemo(
-    () => menu.items.filter((i) => i.category === 'coffee' && i.inStock),
+    () => menu.items.filter((i) => i.category === 'coffee'),
     [menu.items]
   );
 
@@ -305,7 +305,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-espresso/80">
             <a href="#scoops" className="hover:text-olive transition">Ice Cream</a>
             <a href="#matcha" className="hover:text-olive transition">Matcha</a>
-            <a href="#coffee" className="hover:text-olive transition">Coffee</a>
+            <a href="#coffee" className="hover:text-olive transition">Specialty Drinks</a>
             <a href="#sips" className="hover:text-olive transition">Boba &amp; Falooda</a>
             <a href="#visit" className="hover:text-olive transition">Visit</a>
           </nav>
@@ -757,16 +757,16 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
         </div>
       </section>
 
-      {/* Karafa Espresso Bar */}
+      {/* Specialty Drinks */}
       <section id="coffee" className="bg-white border-y border-espresso/10 py-16 md:py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-olive mb-2">
-                Shade-Grown Karafa Beans · La Marzocco
+                Shade-Grown Karafa Espresso · Ceremonial Matcha · Signature Lattes
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl text-espresso">
-                Specialty Coffee Bar
+                Specialty Drinks
               </h2>
             </div>
             <div className="inline-flex bg-cream p-1 rounded-full border border-espresso/10 self-start">
@@ -785,45 +785,62 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {coffees.map((drink) => (
-              <div
-                key={drink.id}
-                className="bg-cream/60 border border-espresso/10 rounded-3xl overflow-hidden flex flex-col justify-between hover:shadow-md transition"
-              >
-                <div className="relative w-full h-48 overflow-hidden bg-espresso/5">
-                  <OptimizedImage
-                    src={drink.image}
-                    alt={drink.name}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
-                  <div>
-                    <div className="flex items-start justify-between gap-2">
-                      <h3 className="font-serif text-xl text-espresso">{drink.name}</h3>
-                      <span className="text-sm font-semibold text-olive">
-                        {formatMoney(drink.priceCents)}
+            {coffees.map((drink) => {
+              const isSoldOut = !drink.inStock || drink.priceCents <= 0;
+              return (
+                <div
+                  key={drink.id}
+                  className={`bg-cream/60 border border-espresso/10 rounded-3xl overflow-hidden flex flex-col justify-between transition ${
+                    isSoldOut ? 'opacity-75' : 'hover:shadow-md'
+                  }`}
+                >
+                  <div className="relative w-full h-56 overflow-hidden bg-[#F3EDE3]">
+                    <OptimizedImage
+                      src={drink.image}
+                      alt={drink.name}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className={`object-contain p-2 ${isSoldOut ? 'grayscale-[40%]' : ''}`}
+                    />
+                    {isSoldOut && (
+                      <span className="absolute top-3 right-3 bg-espresso/90 text-cream text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                        Sold Out
                       </span>
-                    </div>
-                    <p className="text-sm text-espresso/75 mt-2 leading-relaxed">
-                      {drink.description}
-                    </p>
+                    )}
                   </div>
-                  <button
-                    onClick={() =>
-                      addToCart(drink, {
-                        note: drink.dietary.includes('Iced Only') ? 'Iced' : coffeeTemp,
-                      })
-                    }
-                    className="w-full py-2.5 rounded-full border border-olive text-olive font-semibold text-xs hover:bg-olive hover:text-cream transition flex items-center justify-center gap-1.5"
-                  >
-                    <Coffee className="w-3.5 h-3.5" />
-                    Order {drink.dietary.includes('Iced Only') ? 'Iced' : coffeeTemp}
-                  </button>
+                  <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div>
+                      <div className="flex items-start justify-between gap-2">
+                        <h3 className="font-serif text-xl text-espresso">{drink.name}</h3>
+                        <span className={`text-sm font-semibold shrink-0 ${isSoldOut ? 'text-espresso/50' : 'text-olive'}`}>
+                          {isSoldOut ? 'Sold Out' : formatMoney(drink.priceCents)}
+                        </span>
+                      </div>
+                      <p className="text-sm text-espresso/75 mt-2 leading-relaxed">
+                        {drink.description}
+                      </p>
+                    </div>
+                    <button
+                      disabled={isSoldOut}
+                      onClick={() =>
+                        addToCart(drink, {
+                          note: drink.dietary.includes('Iced Only') ? 'Iced' : coffeeTemp,
+                        })
+                      }
+                      className={`w-full py-2.5 rounded-full font-semibold text-xs transition flex items-center justify-center gap-1.5 ${
+                        isSoldOut
+                          ? 'bg-espresso/10 text-espresso/50 border border-espresso/10 cursor-not-allowed'
+                          : 'border border-olive text-olive hover:bg-olive hover:text-cream'
+                      }`}
+                    >
+                      <Coffee className="w-3.5 h-3.5" />
+                      {isSoldOut
+                        ? 'Sold Out'
+                        : `Order ${drink.dietary.includes('Iced Only') ? 'Iced' : coffeeTemp}`}
+                    </button>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
