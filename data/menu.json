@@ -593,52 +593,6 @@
       "inStock": true
     },
     {
-      "id": "matcha-strawberry",
-      "category": "matcha",
-      "subcategory": "Ceremonial",
-      "name": "Strawberry Matcha Latte",
-      "origin": "4-Layer Signature",
-      "priceCents": 595,
-      "description": "House strawberry purée, chilled oat milk, hand-whisked ceremonial matcha, and strawberry cold foam.",
-      "dietary": [
-        "Iced",
-        "Dairy-Free Option"
-      ],
-      "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "matcha-ube",
-      "category": "matcha",
-      "subcategory": "Ceremonial",
-      "name": "Ube Matcha Latte",
-      "origin": "Ceremonial Blend",
-      "priceCents": 595,
-      "description": "Earthy Japanese ceremonial matcha layered over creamy purple ube milk for a striking, lightly sweet cup.",
-      "dietary": [
-        "Iced"
-      ],
-      "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80",
-      "featured": false,
-      "inStock": true
-    },
-    {
-      "id": "matcha-lavender",
-      "category": "matcha",
-      "subcategory": "Ceremonial",
-      "name": "Lavender Matcha Latte",
-      "origin": "Botanical Series",
-      "priceCents": 595,
-      "description": "Floral culinary lavender syrup folded into silky milk and topped with freshly whisked ceremonial matcha.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
-      "featured": false,
-      "inStock": true
-    },
-    {
       "id": "boba-tiger-stripes",
       "category": "sips",
       "subcategory": "Boba Milk Tea",
@@ -993,7 +947,7 @@
       "id": "specialty-phantom-fog-latte",
       "category": "coffee",
       "subcategory": "Specialty Drinks",
-      "name": "Phantom fog latte",
+      "name": "Phantom Fog Latte",
       "origin": "Specialty Drink",
       "priceCents": 0,
       "description": "A smooth, aromatic latte inspired by the classic London Fog, blending fragrant Earl Grey tea with sweet vanilla and creamy milk—available hot or iced.",
@@ -1044,7 +998,7 @@
       "priceCents": 0,
       "description": "A fruity twist on the classic mocha, mixing raspberry syrup, rich chocolate sauce, two shots of bold Karafa espresso, and cold milk over ice, topped with raspberry cold foam and a light dusting of cocoa.",
       "dietary": [
-        "Hot or Iced"
+        "Iced Only"
       ],
       "image": "/images/Coffee/Raspberry Iced Mocha.jpg",
       "featured": true,
@@ -1067,10 +1021,10 @@
     },
     {
       "id": "specialty-strawberry-matcha-latte",
-      "category": "coffee",
-      "subcategory": "Specialty Drinks",
+      "category": "matcha",
+      "subcategory": "Ceremonial",
       "name": "Strawberry Matcha Latte",
-      "origin": "Specialty Drink",
+      "origin": "Matcha Edition",
       "priceCents": 0,
       "description": "A vibrant three-layer drink starting with sweet strawberry puree, followed by creamy cold oat milk and hand-whisked matcha, and finished with a layer of strawberry cold foam.",
       "dietary": [
@@ -1082,10 +1036,10 @@
     },
     {
       "id": "specialty-ube-mango-matcha-latte",
-      "category": "coffee",
-      "subcategory": "Specialty Drinks",
+      "category": "matcha",
+      "subcategory": "Ceremonial",
       "name": "Ube Mango Matcha Latte",
-      "origin": "Specialty Drink",
+      "origin": "Matcha Edition",
       "priceCents": 0,
       "description": "A tropical take on ube matcha—sweet mango milk poured over ice, layered with hand-whisked Tenzo ceremonial matcha, and topped with purple ube cold foam for a fruity, earthy, creamy sip.",
       "dietary": [
@@ -1097,10 +1051,10 @@
     },
     {
       "id": "specialty-ube-strawberry-matcha-latte",
-      "category": "coffee",
-      "subcategory": "Specialty Drinks",
+      "category": "matcha",
+      "subcategory": "Ceremonial",
       "name": "Ube Strawberry Matcha Latte",
-      "origin": "Specialty Drink",
+      "origin": "Matcha Edition",
       "priceCents": 0,
       "description": "A colorful layered iced drink combining strawberry puree and creamy milk over ice, topped with hand-whisked Tenzo ceremonial matcha and a layer of purple ube cold foam.",
       "dietary": [
