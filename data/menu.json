@@ -721,19 +721,88 @@
       "inStock": true
     },
     {
-      "id": "boba-pink-lips",
+      "id": "fruit-tea-lychee-lust",
       "category": "sips",
       "subcategory": "Fruit Tea",
-      "name": "Pink Lips Fruit Tea",
+      "name": "Lychee Lust",
       "origin": "Refreshing Over Ice",
-      "priceCents": 675,
-      "description": "Crisp hibiscus and berry jasmine tea served over ice with strawberry popping boba and rainbow jelly.",
+      "priceCents": 0,
+      "description": "Indulge your cravings with this exotic escape in a cup. A sweet and fragrant lychee tea that's irresistibly refreshing from the first sip to the last.",
       "dietary": [
         "Dairy Free",
-        "Vegan"
+        "Vegan",
+        "Iced"
       ],
-      "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/FruitTeas/Lychee Lust.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "fruit-tea-mangoficient",
+      "category": "sips",
+      "subcategory": "Fruit Tea",
+      "name": "Mangoficient",
+      "origin": "Refreshing Over Ice",
+      "priceCents": 0,
+      "description": "Experience the magnificent taste of pure tropical sunshine. A rich and sweet mango tea, blended to perfection for a smooth, refreshing treat that's simply magnificent.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/FruitTeas/Mangoficient.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "fruit-tea-passionate-love",
+      "category": "sips",
+      "subcategory": "Fruit Tea",
+      "name": "Passionate Love",
+      "origin": "Refreshing Over Ice",
+      "priceCents": 0,
+      "description": "Fall in love with the bold, tropical taste of passion fruit. This vibrant and tangy tea is a perfectly sweet and zesty delight that will capture your heart.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/FruitTeas/Passion world.jpg",
       "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "fruit-tea-pineapple-paradise",
+      "category": "sips",
+      "subcategory": "Fruit Tea",
+      "name": "Pineapple Paradise",
+      "origin": "Refreshing Over Ice",
+      "priceCents": 0,
+      "description": "Your favorite dessert, reimagined as a refreshing fruit tea. Enjoy the sweet, tangy taste of pineapple with a hint of rich, caramelized flavor in every sip.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/FruitTeas/PINEAPPLE.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "fruit-tea-pink-lips",
+      "category": "sips",
+      "subcategory": "Fruit Tea",
+      "name": "Pink Lips",
+      "origin": "Refreshing Over Ice",
+      "priceCents": 0,
+      "description": "Pucker up for a sweet kiss of flavor! This vibrant pink tea is bursting with the classic taste of fresh, juicy strawberries for a perfectly refreshing and delightful treat.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/FruitTeas/Pink Lips.jpg",
+      "featured": true,
       "inStock": true
     },
     {
