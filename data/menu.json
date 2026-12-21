@@ -806,20 +806,88 @@
       "inStock": true
     },
     {
-      "id": "boba-mangonada",
+      "id": "slush-mangonada",
       "category": "sips",
       "subcategory": "Slushes",
-      "name": "Sugar Land Mangonada",
-      "origin": "Sweet & Tangy",
-      "priceCents": 675,
-      "description": "Icy ripe mango slush swirled with tangy chamoy, dusted with Tajín chili-lime, and topped with mango chunks.",
+      "name": "Mangonada",
+      "origin": "Icy Fruit Slush",
+      "priceCents": 0,
+      "description": "Indulge in our refreshing Mangonada slushie, featuring a vibrant mango flavor blended to perfection. It's beautifully garnished with a delightful drizzle of Tajin syrup along the sides and finished with a sprinkle of Tajin powder for an authentic sweet and spicy kick.",
       "dietary": [
         "Dairy Free",
         "Vegan",
-        "Gluten Free"
+        "Iced"
       ],
-      "image": "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/Slushes/mangonada.jpeg",
       "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "slush-pineapplenada",
+      "category": "sips",
+      "subcategory": "Slushes",
+      "name": "Pineapplenada",
+      "origin": "Icy Fruit Slush",
+      "priceCents": 0,
+      "description": "Pineapple fruit slush with a tangy kick of chamoy and tajin.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/hero/mangonada-boba.webp",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "slush-strawberry-burst",
+      "category": "sips",
+      "subcategory": "Slushes",
+      "name": "Strawberry Burst",
+      "origin": "Icy Fruit Slush",
+      "priceCents": 0,
+      "description": "Experience pure berry bliss with our Strawberry Burst... This icy delight is elevated with rainbow jelly for a playful chew and passion popping pearls that burst with tropical tang, creating a fun mix of textures and taste. Refreshing, colorful, and delightfully addictive — it's the perfect pick-me-up for any moment.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/Slushes/STRAW_BURST.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "slush-sunny-mango",
+      "category": "sips",
+      "subcategory": "Slushes",
+      "name": "Sunny Mango",
+      "origin": "Icy Fruit Slush",
+      "priceCents": 0,
+      "description": "Mango slush with rainbow jelly, strawberry popping pearls and strawberry sauce.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/Slushes/SUN_MANGO.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "slush-tropical-dessert",
+      "category": "sips",
+      "subcategory": "Slushes",
+      "name": "Tropical Dessert",
+      "origin": "Icy Fruit Slush",
+      "priceCents": 0,
+      "description": "Mango slush with layers of strawberry and mango puree, topped with chewy tapioca pearls.",
+      "dietary": [
+        "Dairy Free",
+        "Vegan",
+        "Iced"
+      ],
+      "image": "/images/Slushes/TropicalDessert.jpg",
+      "featured": false,
       "inStock": true
     },
     {
