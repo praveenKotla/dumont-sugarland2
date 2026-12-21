@@ -20,7 +20,9 @@ function normalizeName(name: string): string {
 /**
  * Fetches live item prices & availability from Clover Inventory API
  * (GET /v3/merchants/{merchantId}/items) and merges them onto data/menu.json.
- * Cached for 5 minutes (300s) via Next.js fetch revalidation so pages stay fast.
+ * - Cached for 5 minutes (300s) via Next.js fetch revalidation.
+ * - If a product price cannot be found in Clover, logs a warning in Vercel
+ *   and marks the item as Sold Out (inStock: false).
  */
 export async function getLiveMenu(): Promise<MenuData> {
   const baseMenu: MenuData = JSON.parse(JSON.stringify(staticMenu));
@@ -30,6 +32,12 @@ export async function getLiveMenu(): Promise<MenuData> {
   const restApiToken = process.env.CLOVER_REST_API_TOKEN;
 
   if (!merchantId || !restApiToken) {
+    console.warn(
+      '[Clover Menu Sync] Missing CLOVER_MERCHANT_ID or CLOVER_REST_API_TOKEN. Marking unpriced items as Sold Out.'
+    );
+    baseMenu.items = baseMenu.items.map((item) =>
+      item.priceCents <= 0 ? { ...item, inStock: false } : item
+    );
     return baseMenu;
   }
 
@@ -46,7 +54,10 @@ export async function getLiveMenu(): Promise<MenuData> {
     );
 
     if (!res.ok) {
-      console.warn('[Clover Menu Sync] Failed:', res.status);
+      console.error('[Clover Menu Sync] API request failed:', res.status, await res.text().catch(() => ''));
+      baseMenu.items = baseMenu.items.map((item) =>
+        item.priceCents <= 0 ? { ...item, inStock: false } : item
+      );
       return baseMenu;
     }
 
@@ -63,20 +74,53 @@ export async function getLiveMenu(): Promise<MenuData> {
       if (ci.alternateName) byName.set(normalizeName(ci.alternateName), ci);
     }
 
+    const missingPriceItems: string[] = [];
+
     // 1. Sync individual menu items
     baseMenu.items = baseMenu.items.map((item: MenuItem & { cloverItemId?: string }) => {
+      // Scoops use scoopSizes pricing rather than per-flavor Clover item prices
+      if (item.category === 'scoops') {
+        const match =
+          (item.cloverItemId ? byId.get(item.cloverItemId) : undefined) ||
+          byName.get(normalizeName(item.name));
+        if (!match) return item;
+        return {
+          ...item,
+          priceCents: typeof match.price === 'number' && match.price > 0 ? match.price : item.priceCents,
+          inStock: match.available === false ? false : item.inStock,
+        };
+      }
+
       const match =
         (item.cloverItemId ? byId.get(item.cloverItemId) : undefined) ||
         byName.get(normalizeName(item.name));
 
-      if (!match) return item;
+      const hasValidPrice = match && typeof match.price === 'number' && match.price > 0;
+
+      if (!hasValidPrice) {
+        missingPriceItems.push(`${item.name} (${item.id})`);
+        console.warn(
+          `[Clover Price Missing] Item "${item.name}" (id: ${item.id}, category: ${item.category}) not found or has no price in Clover. Showing as Sold Out.`
+        );
+        return {
+          ...item,
+          priceCents: 0,
+          inStock: false,
+        };
+      }
 
       return {
         ...item,
-        priceCents: typeof match.price === 'number' && match.price > 0 ? match.price : item.priceCents,
+        priceCents: match.price as number,
         inStock: match.available === false ? false : item.inStock,
       };
     });
+
+    if (missingPriceItems.length > 0) {
+      console.warn(
+        `[Clover Price Missing Summary] ${missingPriceItems.length} item(s) marked Sold Out due to missing Clover price: ${missingPriceItems.join(', ')}`
+      );
+    }
 
     // 2. Sync scoop sizes if matching size items exist in Clover
     const sizeAliases: Record<string, string[]> = {
@@ -99,7 +143,10 @@ export async function getLiveMenu(): Promise<MenuData> {
 
     return baseMenu;
   } catch (err) {
-    console.warn('[Clover Menu Sync] Error, falling back to static menu.json:', err);
+    console.error('[Clover Menu Sync] Unexpected error, marking unpriced items as Sold Out:', err);
+    baseMenu.items = baseMenu.items.map((item) =>
+      item.priceCents <= 0 ? { ...item, inStock: false } : item
+    );
     return baseMenu;
   }
 }

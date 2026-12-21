@@ -344,9 +344,9 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
               <MapPin className="w-3.5 h-3.5 text-honey" />
               4734 LJ Parkway, Ste. 300 · Sugar Land
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl leading-[1.06] text-espresso">
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.06] text-espresso">
               One counter for the whole table.
-            </h2>
+            </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 shrink-0">

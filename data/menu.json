@@ -2,7 +2,7 @@
   "store": {
     "name": "Dumont Creamery & Café — Sugar Land",
     "shortName": "Dumont Sugar Land",
-    "tagline": "Small-batch world ice cream, shade-grown Karafa espresso, ceremonial matcha, boba & royal falooda.",
+    "tagline": "World-inspired ice cream with unlimited samples, shade-grown Karafa espresso, ceremonial matcha, boba & royal falooda.",
     "address": "4734 LJ Parkway, Ste. 300, Sugar Land, TX 77479",
     "mapsUrl": "https://maps.google.com/?q=4734+LJ+Parkway+Ste+300+Sugar+Land+TX+77479",
     "phone": "(281) 555-0199",
@@ -28,30 +28,50 @@
     {
       "id": "scoops",
       "label": "Scoops",
-      "audience": "For the kid in you.",
-      "caption": "30 global & classic small-batch scoops, plus dairy-free plant-based sorbets.",
-      "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=1200&q=80"
+      "audience": "Unlimited Samples · For the kid in you.",
+      "caption": "30+ world-inspired & classic ice cream flavors plus vegan sorbets — sample as many as you like.",
+      "image": "/images/hero/ice-cream-cones.webp",
+      "objectPosition": "object-center"
+    },
+    {
+      "id": "scoops",
+      "label": "World Flavors",
+      "audience": "Try Before You Scoop.",
+      "caption": "From Royal Kheer and Biscoff to Hokey Pokey — enjoy unlimited free samples at our Sugar Land counter.",
+      "image": "/images/hero/ice-cream-bowls.webp",
+      "objectPosition": "object-center"
     },
     {
       "id": "coffee",
-      "label": "Coffee",
+      "label": "Coffee & Matcha",
       "audience": "For the grown-up in you.",
-      "caption": "Shade-grown Karafa espresso pulled fresh on our La Marzocco, hot or iced.",
-      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+      "caption": "Shade-grown Karafa espresso pulled fresh on our La Marzocco, plus hand-whisked ceremonial matcha.",
+      "image": "/images/hero/coffee-matcha.webp",
+      "objectPosition": "object-center"
     },
     {
       "id": "sips",
-      "label": "Boba",
+      "label": "Boba & Slushes",
       "audience": "For the teen in you.",
-      "caption": "Brewed milk teas, bright fruit teas, and house-cooked chewy tapioca pearls.",
-      "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1200&q=80"
+      "caption": "Purple Patch taro, tangy Sugar Land Mangonada, and Dirty Mad Tea crafted fresh with chewy boba.",
+      "image": "/images/hero/mangonada-boba.webp",
+      "objectPosition": "object-center"
     },
     {
-      "id": "falooda",
-      "label": "Falooda",
-      "audience": "For the whole table.",
-      "caption": "Layered South Asian dessert drinks with basil seeds, vermicelli, roasted nuts & ice cream.",
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1200&q=80"
+      "id": "sips",
+      "label": "Fruit Teas",
+      "audience": "Bright & Refreshing.",
+      "caption": "Crisp brewed fruit teas over ice loaded with strawberry popping boba and rainbow jelly.",
+      "image": "/images/hero/fruit-teas.webp",
+      "objectPosition": "object-center"
+    },
+    {
+      "id": "sips",
+      "label": "Milk Teas",
+      "audience": "House-Cooked Pearls.",
+      "caption": "Thai Milk Tea, Matcha Milk Tea, and Tiger Stripes poured over warm brown sugar tapioca pearls.",
+      "image": "/images/hero/tiger-stripes.webp",
+      "objectPosition": "object-[center_65%]"
     }
   ],
   "scoopSizes": [
@@ -573,83 +593,6 @@
       "inStock": true
     },
     {
-      "id": "coffee-date-cardamom",
-      "category": "coffee",
-      "subcategory": "Best Sellers",
-      "name": "Date Cardamom Latte",
-      "origin": "Karafa Espresso",
-      "priceCents": 595,
-      "description": "Double-shot Karafa espresso sweetened naturally with Medjool date caramel and freshly cracked green cardamom.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "coffee-pistachio-white-mocha",
-      "category": "coffee",
-      "subcategory": "Best Sellers",
-      "name": "Pistachio White Mocha",
-      "origin": "Karafa Espresso",
-      "priceCents": 595,
-      "description": "Roasted pistachio cream and silky white chocolate melted directly into freshly pulled Karafa espresso.",
-      "dietary": [
-        "Hot or Iced",
-        "Contains Nuts"
-      ],
-      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "coffee-spanish-latte",
-      "category": "coffee",
-      "subcategory": "Best Sellers",
-      "name": "Spanish Latte",
-      "origin": "Karafa Espresso",
-      "priceCents": 595,
-      "description": "Rich double espresso poured over sweetened condensed milk, micro-foamed milk, and a whisper of Ceylon cinnamon.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "coffee-iced-kheer",
-      "category": "coffee",
-      "subcategory": "Signatures",
-      "name": "Iced Kheer Affogato Latte",
-      "origin": "Sugar Land Favorite",
-      "priceCents": 625,
-      "description": "Two scoops of our Royal Kheer ice cream blended with bold Karafa espresso and chilled milk — creamy, spiced, and unforgettable.",
-      "dietary": [
-        "Iced Only",
-        "Contains Nuts"
-      ],
-      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "coffee-dumont-blanc",
-      "category": "coffee",
-      "subcategory": "Signatures",
-      "name": "Dumont Blanc",
-      "origin": "Citrus Espresso",
-      "priceCents": 595,
-      "description": "Shaken vanilla espresso over crystal ice crowned with orange-blossom cold foam and fresh grated orange zest.",
-      "dietary": [
-        "Iced Only"
-      ],
-      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
-      "featured": false,
-      "inStock": true
-    },
-    {
       "id": "matcha-strawberry",
       "category": "matcha",
       "subcategory": "Ceremonial",
@@ -801,6 +744,385 @@
       ],
       "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
       "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "specialty-blackberry-white-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Blackberry White Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A delicious balance of fruit and coffee, pairing sweet blackberry flavor with rich, creamy white chocolate mocha and our bold signature Karafa espresso.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/blackberry.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-brown-sugar-shaken-espresso",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Brown Sugar Shaken Espresso",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Two shots of bold Karafa espresso hand-shaken over ice with rich brown sugar syrup until frothy, then topped with a splash of cold milk.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/cinnamon-brown-sugar-shaken-espresso.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-cinnamon-brown-sugar-shaken-espresso",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Cinnamon Brown Sugar Shaken Espresso",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Two shots of bold Karafa espresso hand-shaken over ice with brown sugar syrup and warm cinnamon, finished with a splash of cold milk.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/cinnamon-brown-sugar-shaken-espresso.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-coco-americano",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Coco Americano",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Two shots of freshly pulled Karafa espresso poured over chilled coconut water and ice for a light, crisp, refreshing twist on a classic Americano.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/CocoAmericano.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-creme-brulee-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Creme Brulee Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Bold Karafa espresso blended with rich caramelized vanilla flavor and smooth milk for a sweet, dessert-inspired latte—available hot or iced.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/hero/coffee-matcha.webp",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-creme-brulee-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Creme Brulee Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Rich chocolate mocha sauce and caramelized crème brûlée flavor blended with two shots of bold Karafa espresso and smooth milk—served hot or iced.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/cremebruleMocha.png",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-cuppa-smores",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Cuppa Smores",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Rich chocolate sauce, toasted marshmallow, and graham cracker flavors blended with two shots of bold Karafa espresso and creamy milk—available hot or iced.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/cuppa-smores.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-dark-raspberry-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Dark Raspberry Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Rich dark chocolate mocha sauce and sweet-tart raspberry syrup blended with two shots of bold Karafa espresso and smooth milk—served hot or iced.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/dark-raspberry-mocha.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-date-cardamom-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Date Cardamom Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Naturally sweet date sauce blended with a touch of warm, fragrant cardamom powder and balanced by our bold Karafa espresso for a smooth, aromatic latte.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/date-cardamom-latte.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-iced-kheer",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Iced Kheer",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Two scoops of our authentic Kheer ice cream—packed with rice pudding flavor, cardamom, saffron, and crunchy almonds—blended with freshly pulled Karafa espresso and milk for a rich, creamy, spiced iced coffee.",
+      "dietary": [
+        "Iced Only",
+        "Contains Nuts"
+      ],
+      "image": "/images/Coffee/IcedKheer.png",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-iced-pumpkin-spice-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Iced Pumpkin Spice Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Warm pumpkin spice flavors—cinnamon, nutmeg, and clove—blended with two shots of bold Karafa espresso and cold milk over ice.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/iced-pumpkin-spice-latte.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-iced-ube-coconut-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Iced Ube Coconut Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Creamy toasted coconut and sweet, nutty ube layered over ice and topped with our signature ube cold foam for a smooth, tropical iced latte.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/iced-ube-coconut-latte.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-lavender-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Lavender Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Bold Karafa espresso and smooth milk infused with lightly sweet, floral lavender syrup—enjoy it hot or over ice.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/lavender-latte.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-og-cold-coffee",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "OG Cold Coffee",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Our signature thick, creamy blended coffee. Two shots of bold Karafa espresso are spun with a scoop of Vanilla Bean ice cream, cold milk, vanilla syrup, and ice into a smooth, sweet, refreshing frappe-style drink.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/og-cold-coffee.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-peanut-butter-dark-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Peanut Butter Dark Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A rich, nutty treat made with dark chocolate mocha sauce, creamy peanut butter, two shots of bold Karafa espresso, and milk. Enjoy it hot for a warm, comforting cup or iced for a smooth, chilled drink.",
+      "dietary": [
+        "Hot or Iced",
+        "Contains Nuts"
+      ],
+      "image": "/images/Coffee/peanut-butter-dark-mocha.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-peanut-butter-white-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Peanut Butter White Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Sweet, nutty, and smooth—made by blending white chocolate mocha sauce and rich peanut butter with two shots of bold Karafa espresso and milk. Available hot for a cozy cup or iced for a cool, creamy treat.",
+      "dietary": [
+        "Hot or Iced",
+        "Contains Nuts"
+      ],
+      "image": "/images/Coffee/peanut-butter-white-mocha.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-phantom-fog-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Phantom fog latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A smooth, aromatic latte inspired by the classic London Fog, blending fragrant Earl Grey tea with sweet vanilla and creamy milk—available hot or iced.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/hero/coffee-matcha.webp",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-pistachio-white-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Pistachio White Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A smooth blend of nutty pistachio flavor, creamy white chocolate mocha, and our bold Karafa espresso for a rich, sweet coffee.",
+      "dietary": [
+        "Hot or Iced",
+        "Contains Nuts"
+      ],
+      "image": "/images/Coffee/pistachio-white-mocha.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-pumpkin-spice-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Pumpkin Spice Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Warm pumpkin spice flavors blended with two shots of bold Karafa espresso and steamed milk, finished with a light sprinkle of fall spice.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/iced-pumpkin-spice-latte.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-raspberry-iced-mocha-with-foam",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Raspberry Iced Mocha with Foam",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A fruity twist on the classic mocha, mixing raspberry syrup, rich chocolate sauce, two shots of bold Karafa espresso, and cold milk over ice, topped with raspberry cold foam and a light dusting of cocoa.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/Raspberry Iced Mocha.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-spanish-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Spanish Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A rich, creamy, lightly sweet European classic made by mixing two shots of bold Karafa espresso with sweetened condensed milk, topped with smooth steamed milk and a light sprinkle of cinnamon.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/hero/coffee-matcha.webp",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-strawberry-matcha-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Strawberry Matcha Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A vibrant three-layer drink starting with sweet strawberry puree, followed by creamy cold oat milk and hand-whisked matcha, and finished with a layer of strawberry cold foam.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/Strawberry Matcha Latte.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-ube-mango-matcha-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Ube Mango Matcha Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A tropical take on ube matcha—sweet mango milk poured over ice, layered with hand-whisked Tenzo ceremonial matcha, and topped with purple ube cold foam for a fruity, earthy, creamy sip.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/ube-mango-matcha-latte.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-ube-strawberry-matcha-latte",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "Ube Strawberry Matcha Latte",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "A colorful layered iced drink combining strawberry puree and creamy milk over ice, topped with hand-whisked Tenzo ceremonial matcha and a layer of purple ube cold foam.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/Coffee/ube-strawberry-matcha-latte.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "specialty-white-raspberry-mocha",
+      "category": "coffee",
+      "subcategory": "Specialty Drinks",
+      "name": "White Raspberry Mocha",
+      "origin": "Specialty Drink",
+      "priceCents": 0,
+      "description": "Creamy white chocolate mocha sauce and bright raspberry syrup blended with two shots of bold Karafa espresso and smooth milk—available hot or iced.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/Coffee/white-raspberry-mocha.jpeg",
+      "featured": true,
       "inStock": true
     }
   ],
