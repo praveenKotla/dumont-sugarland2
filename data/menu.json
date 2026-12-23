@@ -936,22 +936,6 @@
       "inStock": true
     },
     {
-      "id": "smoothie-snow-mountain",
-      "category": "sips",
-      "subcategory": "Smoothies",
-      "name": "Snow Mountain",
-      "origin": "Creamy Blended Smoothie",
-      "priceCents": 0,
-      "description": "A rich vanilla based smoothie with Oreo cookie chunks.",
-      "dietary": [
-        "Iced",
-        "Contains Wheat"
-      ],
-      "image": "/images/Smoothies/snowMountain.jpeg",
-      "featured": false,
-      "inStock": true
-    },
-    {
       "id": "smoothie-taro-smoothie",
       "category": "sips",
       "subcategory": "Smoothies",
