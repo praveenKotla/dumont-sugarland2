@@ -78,6 +78,7 @@ type TopCategoryId =
   | 'coffee-matcha'
   | 'milk-teas'
   | 'fruit-teas'
+  | 'smoothies'
   | 'slushes-falooda';
 
 const TOP_CATEGORIES: { id: TopCategoryId; label: string; subtitle: string }[] = [
@@ -105,6 +106,11 @@ const TOP_CATEGORIES: { id: TopCategoryId; label: string; subtitle: string }[] =
     id: 'fruit-teas',
     label: 'Fruit Teas',
     subtitle: 'Bright, refreshing fruit teas brewed fresh over ice.',
+  },
+  {
+    id: 'smoothies',
+    label: 'Smoothies',
+    subtitle: 'Thick, creamy blended smoothies crafted fresh to order.',
   },
   {
     id: 'slushes-falooda',
@@ -260,6 +266,12 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
     if (activeCategory === 'fruit-teas') {
       return menu.items.filter(
         (i) => i.category === 'sips' && i.subcategory === 'Fruit Tea'
+      );
+    }
+
+    if (activeCategory === 'smoothies') {
+      return menu.items.filter(
+        (i) => i.category === 'sips' && i.subcategory === 'Smoothies'
       );
     }
 

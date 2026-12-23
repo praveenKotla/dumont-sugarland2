@@ -891,47 +891,127 @@
       "inStock": true
     },
     {
-      "id": "falooda-kheer",
+      "id": "smoothie-horchata-smoothie",
       "category": "sips",
-      "subcategory": "Falooda",
-      "name": "Royal Kheer Falooda",
-      "origin": "Layered Dessert",
-      "priceCents": 899,
-      "description": "Chilled cardamom milk layered with silky vermicelli, soaked basil seeds, a scoop of Royal Kheer ice cream, and roasted nuts.",
+      "subcategory": "Smoothies",
+      "name": "Horchata Smoothie",
+      "origin": "Creamy Blended Smoothie",
+      "priceCents": 0,
+      "description": "Refreshing and creamy cinnamon spiced smoothie with sweet comforting flavors.",
       "dietary": [
-        "Contains Nuts"
+        "Iced"
       ],
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
-      "featured": true,
-      "inStock": true
-    },
-    {
-      "id": "falooda-mango",
-      "category": "sips",
-      "subcategory": "Falooda",
-      "name": "Alphonso Mango Falooda",
-      "origin": "Layered Dessert",
-      "priceCents": 899,
-      "description": "Lush mango milk, vermicelli, basil seeds, and a generous scoop of mango ice cream finished with pistachios.",
-      "dietary": [
-        "Contains Nuts"
-      ],
-      "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/Smoothies/HarachaSmoothie.jpeg",
       "featured": false,
       "inStock": true
     },
     {
-      "id": "falooda-butterscotch",
+      "id": "smoothie-matcha-smoothie",
+      "category": "sips",
+      "subcategory": "Smoothies",
+      "name": "Matcha Smoothie",
+      "origin": "Creamy Blended Smoothie",
+      "priceCents": 0,
+      "description": "A creamy, refreshing smoothie made with Tenzo Premium Matcha, blended smooth with milk and ice.",
+      "dietary": [
+        "Iced"
+      ],
+      "image": "/images/Smoothies/MATCHA_SMOOTH.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "smoothie-purple-patch",
+      "category": "sips",
+      "subcategory": "Smoothies",
+      "name": "Purple Patch",
+      "origin": "Creamy Blended Smoothie",
+      "priceCents": 0,
+      "description": "A creamy, purple delight made with sweet taro root blended to perfection. Rich, nutty, and naturally sweet with a velvety texture, this smoothie is as beautiful as it is refreshing.",
+      "dietary": [
+        "Iced"
+      ],
+      "image": "/images/Smoothies/Purple Patch.jpg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "smoothie-snow-mountain",
+      "category": "sips",
+      "subcategory": "Smoothies",
+      "name": "Snow Mountain",
+      "origin": "Creamy Blended Smoothie",
+      "priceCents": 0,
+      "description": "A rich vanilla based smoothie with Oreo cookie chunks.",
+      "dietary": [
+        "Iced",
+        "Contains Wheat"
+      ],
+      "image": "/images/Smoothies/snowMountain.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "smoothie-taro-smoothie",
+      "category": "sips",
+      "subcategory": "Smoothies",
+      "name": "Taro Smoothie",
+      "origin": "Creamy Blended Smoothie",
+      "priceCents": 0,
+      "description": "Taro Smoothie with Boba and custard pudding as topping.",
+      "dietary": [
+        "Iced",
+        "With Boba"
+      ],
+      "image": "/images/Smoothies/TaroSmoothie.avif",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "falooda-butterscotch-falooda",
       "category": "sips",
       "subcategory": "Falooda",
       "name": "Butterscotch Falooda",
       "origin": "Layered Dessert",
-      "priceCents": 899,
-      "description": "Caramelized butterscotch milk, vermicelli, basil seeds, Crunchy Butterscotch ice cream, and golden praline crumble.",
+      "priceCents": 0,
+      "description": "Golden caramel luxury in a glass. Layers of butterscotch ice cream base milk, silky noodles, and basil seeds come together with generous scoop of our butterscotch ice cream and roasted nuts and Tutti Fruity at the top. Sweet, creamy, and irresistibly nostalgic.",
       "dietary": [
-        "Contains Nuts"
+        "Contains Nuts",
+        "Contains Dairy"
       ],
-      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=800&q=80",
+      "image": "/images/Faloodas/butterscotch-falooda.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "falooda-kheer-falooda",
+      "category": "sips",
+      "subcategory": "Falooda",
+      "name": "Kheer Falooda",
+      "origin": "Layered Dessert",
+      "priceCents": 0,
+      "description": "Dessert meets drink in this luxurious fusion. Rose-kissed milk layered with silky falooda noodles, basil seeds, and roasted nuts — crowned with a scoop of our signature kheer ice cream. A refreshing, nutty, and creamy indulgence that needs both a spoon and a straw.",
+      "dietary": [
+        "Contains Nuts",
+        "Contains Dairy"
+      ],
+      "image": "/images/Faloodas/kheer-falooda.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "falooda-mango-falooda",
+      "category": "sips",
+      "subcategory": "Falooda",
+      "name": "Mango Falooda",
+      "origin": "Layered Dessert",
+      "priceCents": 0,
+      "description": "A tropical twist on a timeless favorite. Velvety mango flavored milk, layered with chewy falooda noodles and basil seeds, then topped with a scoop of our rich mango ice cream and roasted nuts & Tutti fruiti to top off. Sunshine in every sip and bite.",
+      "dietary": [
+        "Contains Nuts",
+        "Contains Dairy"
+      ],
+      "image": "/images/Faloodas/mango-falooda.jpeg",
       "featured": false,
       "inStock": true
     },
