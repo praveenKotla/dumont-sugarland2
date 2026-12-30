@@ -26,9 +26,18 @@
   },
   "heroPillars": [
     {
+      "id": "coffees",
+      "targetCategory": "coffees",
+      "label": "Coffees",
+      "audience": "Winter Served Fresh",
+      "caption": "Bold Karafa espresso classics, lattes, chai & seasonal winter drinks — hot or iced.",
+      "image": "/images/rcoffee/winterServed.jpg",
+      "bgColor": "#2C1E18"
+    },
+    {
       "id": "featured",
       "itemId": "scoop-vanilla-plum-cake-delight",
-      "label": "December Featured",
+      "label": "Featured",
       "audience": "Limited-Time Holiday Scoop",
       "caption": "Vanilla Plum Cake Delight — Creamy vanilla ice cream swirled with spiced plum cake & dried fruits.",
       "image": "/images/featured/plumCakeSlider.png"
@@ -36,7 +45,7 @@
     {
       "id": "featured",
       "itemId": "scoop-maple-cinnamon-shortbread",
-      "label": "December Featured",
+      "label": "Featured",
       "audience": "A Little Maple Magic",
       "caption": "Maple Cinnamon Shortbread — Rich maple syrup, warm cinnamon spice & buttery shortbread crumble.",
       "image": "/images/featured/mapleCenamonSlider.png"
@@ -44,7 +53,7 @@
     {
       "id": "featured",
       "itemId": "scoop-ube",
-      "label": "December Featured",
+      "label": "Featured",
       "audience": "Your Purple Favourite",
       "caption": "Ube — Creamy, vibrant scoop made with real ube, nutty vanilla notes & gentle sweetness.",
       "image": "/images/featured/ubeSlider.png"
@@ -52,7 +61,7 @@
     {
       "id": "featured",
       "itemId": "scoop-grasshopper-pie",
-      "label": "December Featured",
+      "label": "Featured",
       "audience": "Minty. Crunchy. Chocolatey.",
       "caption": "Grasshopper Pie — Cool mint ice cream paired with chocolate cookie crumbles and chocolate chips.",
       "image": "/images/featured/grosshopperSlider.png"
@@ -108,7 +117,7 @@
       "category": "scoops",
       "subcategory": "World Flavors",
       "name": "Vanilla Plum Cake Delight",
-      "origin": "December Featured",
+      "origin": "Featured",
       "priceCents": 479,
       "description": "A timeless classic with a festive twist! Creamy, smooth vanilla ice cream swirled with generous chunks of rich, spiced plum cake, bursting with dried fruits and warm notes. Perfectly balanced for a luscious, comforting dessert that feels like a celebration in every bite.",
       "dietary": [
@@ -124,7 +133,7 @@
       "category": "scoops",
       "subcategory": "World Flavors",
       "name": "Maple Cinnamon Shortbread",
-      "origin": "December Featured",
+      "origin": "Featured",
       "priceCents": 479,
       "description": "A luscious blend of rich maple syrup and warm cinnamon spice, paired with buttery shortbread crumble for the perfect autumn indulgence. This flavor is a cozy treat that captures the essence of fall in every creamy scoop.",
       "dietary": [
@@ -1700,6 +1709,248 @@
         "Contains Wheat"
       ],
       "image": "/images/Bakery/Sticky Bun.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-affogato-single-shot",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Affogato Single shot",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "A milder take on the classic Italian dessert—a scoop of your favorite Dumont ice cream \"drowned\" in a single shot of rich, hot Karafa espresso, offering a gentler coffee flavor that lets the ice cream shine.",
+      "dietary": [
+        "Hot"
+      ],
+      "image": "/images/rcoffee/Affogato.png",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-americano",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Americano",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Bold, rich, and simple. Two shots of signature Karafa espresso topped with pure water—available hot for a classic, robust cup or iced for a crisp, refreshing sip.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/rcoffee/icedAmericano.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-blackforest-mocha",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Blackforest Mocha",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Chocolate cake in a cup. A rich mocha blended with sweet dark cherry and espresso, dusted with cocoa. Served iced with chocolate cherry cold foam on top.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/rcoffee/winterServed.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-cammy-s-addiction",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Cammy’s Addiction",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "A signature house specialty latte crafted with bold espresso, creamy milk, and a sweet, indulgent flavor blend.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/rcoffee/caramel.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-candy-cane-mocha",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Candy Cane Mocha",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "The holidays in a mug—chocolate, peppermint, and a hint of vanilla blended with espresso. Served iced with peppermint vanilla cold foam and crushed candy cane.",
+      "dietary": [
+        "Iced Only"
+      ],
+      "image": "/images/rcoffee/winterServed.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-cappuccino",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Cappuccino",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "The timeless Italian classic. Two shots of bold Karafa espresso combined with steamed milk and topped with a deep, airy layer of foam for a rich, foam-forward coffee experience.",
+      "dietary": [
+        "Hot"
+      ],
+      "image": "/images/rcoffee/Cappuccino.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-chai-latte",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Chai Latte",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Warm, aromatic spiced black tea blended with steamed or chilled milk and finished with light foam and a hint of cinnamon.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/rcoffee/chailatte.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-double-shot-espresso",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Double shot espresso",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "The pure, unadulterated heart of coffee—a freshly pulled double shot (doppio) of signature Karafa espresso that is rich, aromatic, and full-bodied with a layer of golden crema.",
+      "dietary": [
+        "Hot"
+      ],
+      "image": "/images/rcoffee/expresso.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-flat-white",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Flat white",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Strong, smooth, and modern. Two shots of bold Karafa espresso integrated with steamed milk and a thin layer of smooth microfoam—richer than a latte with a balanced coffee-to-milk ratio.",
+      "dietary": [
+        "Hot"
+      ],
+      "image": "/images/rcoffee/flatwhite.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-hot-chocolate",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Hot Chocolate",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "A rich, comforting non-coffee treat made with melted premium chocolate chips and dark Ghirardelli mocha sauce blended into creamy steamed milk (often finished with cocoa dusting, chocolate drizzle, or marshmallows).",
+      "dietary": [
+        "Hot"
+      ],
+      "image": "/images/rcoffee/hotchocolate.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-latte",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Latte",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "A coffeehouse classic combining bold Karafa espresso with creamy milk and a light layer of foam. Enjoy it hot for a comforting sip or iced for a refreshing pick-me-up.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/rcoffee/latte.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-matcha-latte",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Matcha Latte",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Vibrant, earthy hand-whisked ceremonial matcha blended with creamy steamed or cold milk for a smooth, balanced tea latte.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/rcoffee/machaLatte.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-mocha",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Mocha",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "A decadent, rich treat combining premium dark chocolate mocha sauce and a hint of sweet vanilla with bold Karafa espresso and creamy milk.",
+      "dietary": [
+        "Hot or Iced"
+      ],
+      "image": "/images/rcoffee/mocha.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-salted-caramel-chai-latte",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Salted Caramel Chai Latte",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Cozy spiced chai swirled with caramel and a touch of sea salt, made with sugar-free chai. Served iced with a cloud of caramel cold foam on top.",
+      "dietary": [
+        "Iced Only",
+        "Sugar Free"
+      ],
+      "image": "/images/rcoffee/winterServed.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-single-shot-espresso",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Single shot espresso",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "A single, freshly pulled shot of signature Karafa espresso—rich, aromatic, and full-bodied with a smooth layer of golden crema.",
+      "dietary": [
+        "Hot"
+      ],
+      "image": "/images/rcoffee/expresso.jpg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "coffee-snickerdoodle-latte",
+      "category": "coffees",
+      "subcategory": "Coffees",
+      "name": "Snickerdoodle Latte",
+      "origin": "Karafa Coffee & Classics",
+      "priceCents": 0,
+      "description": "Tastes like a warm cinnamon sugar cookie in a cup. Espresso with cookie butter, spiced brown sugar, and a pinch of sea salt, finished with cinnamon sugar. Served iced with salted vanilla cold foam and Biscoff cookie crumbs.",
+      "dietary": [
+        "Iced Only",
+        "Contains Wheat"
+      ],
+      "image": "/images/rcoffee/winterServed.jpg",
       "featured": false,
       "inStock": true
     }
