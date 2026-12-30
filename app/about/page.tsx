@@ -1,5 +1,12 @@
 import React from 'react';
 import Link from 'next/link';
+import { Jost } from 'next/font/google';
+
+const logoFont = Jost({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  fallback: ['Futura', 'Century Gothic', 'Avenir Next', 'sans-serif'],
+});
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { isAboutPagePublic, isOwnerRequest } from '@/lib/ownerAccess';
@@ -53,21 +60,24 @@ export default async function AboutPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white text-espresso">
       {/* Sticky Top Header */}
-      <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-espresso/10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <Link href="/" className="flex flex-col">
-            <span className="font-serif text-xl font-semibold tracking-tight text-olive leading-none">
-              Dumont
-            </span>
-            <span className="text-[11px] uppercase tracking-[0.18em] text-espresso/60 mt-0.5">
-              Sugar Land · TX
-            </span>
+      <header
+        className={`${logoFont.className} sticky top-0 z-40 border-b border-white/15 text-white shadow-sm`}
+        style={{ backgroundColor: '#194C48' }}
+      >
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+          <Link href="/" className="inline-flex items-center shrink-0" aria-label="Dumont Creamery & Café — Sugar Land">
+            <img
+              src="/images/dumont-logo.png"
+              alt="Dumont Creamery & Café — Sugar Land"
+              className="h-9 sm:h-11 w-auto object-contain"
+            />
           </Link>
 
           <div className="flex items-center gap-3">
             <Link
               href="/"
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-4 py-2 rounded-full bg-olive text-cream hover:bg-olive-dark transition shadow-sm"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium tracking-[0.05em] px-4 py-2 rounded-full bg-white hover:bg-white/90 transition shadow-sm"
+              style={{ color: '#194C48' }}
             >
               <ArrowLeft className="w-4 h-4" />
               Back to Menu
@@ -98,31 +108,44 @@ export default async function AboutPage() {
 
         {/* Sugar Land Store Video Section */}
         <section className="bg-[#F7F5F0] border-y border-espresso/10 py-12 md:py-16">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-6">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-olive mb-1.5">
-                  Take a Look Inside
-                </p>
-                <h2 className="font-serif text-2xl sm:text-4xl text-espresso">
-                  Dumont Sugar Land Store Tour
-                </h2>
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10 items-center">
+            <div className="md:col-span-6 space-y-4">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-olive">
+                Take a Look Inside
+              </p>
+              <h2 className="font-serif text-2xl sm:text-4xl text-espresso leading-tight">
+                Dumont Sugar Land Store Tour
+              </h2>
+              <p className="text-sm sm:text-base text-espresso/75 leading-relaxed">
+                Step inside our Sugar Land counter—freshly baked croissants, 30+ world-inspired
+                ice cream flavors with unlimited samples, crafted boba, and bold Karafa espresso
+                served hot and iced.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-3">
+                <Link
+                  href="/"
+                  className="bg-olive text-cream px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-olive-dark transition shadow-sm"
+                >
+                  Order Online
+                </Link>
+                <a
+                  href="https://maps.google.com/?q=4734+LJ+Parkway+Ste+300+Sugar+Land+TX+77479"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold px-5 py-2.5 rounded-full border border-espresso/20 bg-white text-espresso hover:border-olive hover:text-olive transition"
+                >
+                  <MapPin className="w-4 h-4 text-olive" />
+                  Get Directions
+                </a>
               </div>
-              <a
-                href="https://maps.google.com/?q=4734+LJ+Parkway+Ste+300+Sugar+Land+TX+77479"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold px-4 py-2 rounded-full border border-espresso/20 bg-white text-espresso hover:border-olive hover:text-olive transition self-start"
-              >
-                <MapPin className="w-3.5 h-3.5 text-olive" />
-                Get Directions
-              </a>
             </div>
 
-            <StoreVideoPlayer
-              src="/videos/sugarland-store.mp4"
-              poster="/images/store/store-1.jpg"
-            />
+            <div className="md:col-span-6">
+              <StoreVideoPlayer
+                src="/videos/sugarland-store.mp4"
+                poster="/images/store/store-video-poster.jpg"
+              />
+            </div>
           </div>
         </section>
 
@@ -292,11 +315,14 @@ export default async function AboutPage() {
         </section>
       </main>
 
-      <footer className="bg-espresso text-cream/80 py-8 mt-auto">
+      <footer
+        className={`${logoFont.className} text-white/85 py-8 mt-auto tracking-[0.05em]`}
+        style={{ backgroundColor: '#194C48' }}
+      >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <p>© {new Date().getFullYear()} Dumont Creamery &amp; Café — Sugar Land. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <Link href="/" className="hover:text-cream underline">
+            <Link href="/" className="hover:text-white underline">
               Menu
             </Link>
             <span>@dumont.sugarland</span>
