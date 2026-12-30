@@ -31,8 +31,8 @@
       "label": "Coffees",
       "audience": "Winter Served Fresh",
       "caption": "Bold Karafa espresso classics, lattes, chai & seasonal winter drinks — hot or iced.",
-      "image": "/images/rcoffee/winterServed.jpg",
-      "bgColor": "#2C1E18"
+      "image": "/images/rcoffee/winter.avif",
+      "bgColor": "#00321A"
     },
     {
       "id": "featured",
@@ -1728,21 +1728,6 @@
       "inStock": true
     },
     {
-      "id": "coffee-americano",
-      "category": "coffees",
-      "subcategory": "Coffees",
-      "name": "Americano",
-      "origin": "Karafa Coffee & Classics",
-      "priceCents": 0,
-      "description": "Bold, rich, and simple. Two shots of signature Karafa espresso topped with pure water—available hot for a classic, robust cup or iced for a crisp, refreshing sip.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "/images/rcoffee/icedAmericano.jpg",
-      "featured": false,
-      "inStock": true
-    },
-    {
       "id": "coffee-blackforest-mocha",
       "category": "coffees",
       "subcategory": "Coffees",
@@ -1784,21 +1769,6 @@
         "Iced Only"
       ],
       "image": "/images/rcoffee/winterServed.jpg",
-      "featured": false,
-      "inStock": true
-    },
-    {
-      "id": "coffee-cappuccino",
-      "category": "coffees",
-      "subcategory": "Coffees",
-      "name": "Cappuccino",
-      "origin": "Karafa Coffee & Classics",
-      "priceCents": 0,
-      "description": "The timeless Italian classic. Two shots of bold Karafa espresso combined with steamed milk and topped with a deep, airy layer of foam for a rich, foam-forward coffee experience.",
-      "dietary": [
-        "Hot"
-      ],
-      "image": "/images/rcoffee/Cappuccino.jpg",
       "featured": false,
       "inStock": true
     },
@@ -1863,21 +1833,6 @@
       "inStock": true
     },
     {
-      "id": "coffee-latte",
-      "category": "coffees",
-      "subcategory": "Coffees",
-      "name": "Latte",
-      "origin": "Karafa Coffee & Classics",
-      "priceCents": 0,
-      "description": "A coffeehouse classic combining bold Karafa espresso with creamy milk and a light layer of foam. Enjoy it hot for a comforting sip or iced for a refreshing pick-me-up.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "/images/rcoffee/latte.jpg",
-      "featured": false,
-      "inStock": true
-    },
-    {
       "id": "coffee-matcha-latte",
       "category": "coffees",
       "subcategory": "Coffees",
@@ -1889,21 +1844,6 @@
         "Hot or Iced"
       ],
       "image": "/images/rcoffee/machaLatte.jpg",
-      "featured": false,
-      "inStock": true
-    },
-    {
-      "id": "coffee-mocha",
-      "category": "coffees",
-      "subcategory": "Coffees",
-      "name": "Mocha",
-      "origin": "Karafa Coffee & Classics",
-      "priceCents": 0,
-      "description": "A decadent, rich treat combining premium dark chocolate mocha sauce and a hint of sweet vanilla with bold Karafa espresso and creamy milk.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "/images/rcoffee/mocha.jpg",
       "featured": false,
       "inStock": true
     },
