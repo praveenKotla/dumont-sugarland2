@@ -1,5 +1,6 @@
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
+import { markOrderAsOnlinePickup } from '@/lib/cloverOrderType';
 
 function verifyCloverSignature(
     rawBody: string,
@@ -93,6 +94,13 @@ export async function POST(req: Request) {
     }
 
     console.log('[Clover Order Resolved]', { paymentId, orderId });
+
+    // Step 1b: Stamp ONLINE PICKUP orderType + title/note before printing
+    await markOrderAsOnlinePickup(orderId, {
+      baseUrl,
+      merchantId,
+      token: restApiToken,
+    });
 
     // Step 2: Send the Order to the merchant's default Clover order/kitchen printer
     const printRes = await fetch(
