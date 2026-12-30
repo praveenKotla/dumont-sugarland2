@@ -51,6 +51,7 @@ export interface MenuData {
   };
   heroPillars: {
     id: string;
+    itemId?: string;
     label: string;
     audience: string;
     caption: string;
@@ -73,6 +74,7 @@ interface CartEntry {
 }
 
 type TopCategoryId =
+  | 'featured'
   | 'scoops'
   | 'world-flavors'
   | 'coffee-matcha'
@@ -83,6 +85,11 @@ type TopCategoryId =
   | 'bakery';
 
 const TOP_CATEGORIES: { id: TopCategoryId; label: string; subtitle: string }[] = [
+  {
+    id: 'featured',
+    label: 'Featured',
+    subtitle: 'December featured scoops — limited-time holiday flavors & fan favorites.',
+  },
   {
     id: 'scoops',
     label: 'Scoops',
@@ -169,7 +176,7 @@ function OptimizedImage({
 
 export default function DumontStorefront({ initialMenu }: { initialMenu: MenuData }) {
   const [menu, setMenu] = useState<MenuData>(initialMenu);
-  const [activeCategory, setActiveCategory] = useState<TopCategoryId>('scoops');
+  const [activeCategory, setActiveCategory] = useState<TopCategoryId>('featured');
   const [activePillar, setActivePillar] = useState(0);
   const [sliderPaused, setSliderPaused] = useState(false);
 
@@ -223,6 +230,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
   // Map hero pillar clicks to the corresponding top category
   const mapPillarToCategory = (label: string, id: string): TopCategoryId => {
     const l = label.toLowerCase();
+    if (id === 'featured' || l.includes('featured')) return 'featured';
     if (l.includes('world')) return 'world-flavors';
     if (id === 'scoops') return 'scoops';
     if (id === 'coffee' || l.includes('matcha')) return 'coffee-matcha';
@@ -236,6 +244,10 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
 
   // Items for the currently active category
   const visibleItems = useMemo(() => {
+    if (activeCategory === 'featured') {
+      return menu.items.filter((i) => i.featured);
+    }
+
     if (activeCategory === 'scoops') {
       const allScoops = menu.items.filter((i) => i.category === 'scoops');
       if (scoopFilter === 'All') return allScoops;
@@ -411,6 +423,9 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
 
   const studioItem = menu.items.find((i) => i.id === studioItemId) || menu.items[0];
   const currentPillar = menu.heroPillars[activePillar] || menu.heroPillars[0];
+  const currentSlideItem = currentPillar?.itemId
+    ? menu.items.find((i) => i.id === currentPillar.itemId) || null
+    : null;
   const totalSlides = menu.heroPillars.length;
 
   useEffect(() => {
@@ -608,9 +623,9 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
             </button>
           </div>
 
-          {/* Minimal Caption & Indicator Dots Bar */}
-          <div className="bg-white border-t border-olive/10 px-5 py-4 sm:px-7 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div className="min-w-0">
+          {/* Featured Caption, Direct Order Button & Indicator Dots Bar */}
+          <div className="bg-white border-t border-olive/10 px-5 py-4 sm:px-7 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div className="min-w-0 flex-1">
               <p className="text-[11px] uppercase tracking-[0.2em] text-honey font-bold">
                 {currentPillar.audience}
               </p>
@@ -618,20 +633,61 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
                 {currentPillar.caption}
               </p>
             </div>
-            <div className="flex items-center gap-1.5 shrink-0">
-              {menu.heroPillars.map((slide, idx) => (
-                <button
-                  key={`dot-${idx}`}
-                  type="button"
-                  onClick={() => setActivePillar(idx)}
-                  aria-label={`Show ${slide.label}`}
-                  className={`h-2 rounded-full transition-all ${
-                    idx === activePillar
-                      ? 'w-7 bg-olive'
-                      : 'w-2 bg-espresso/20 hover:bg-olive/50'
-                  }`}
-                />
-              ))}
+
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              {currentSlideItem && (() => {
+                const slidePrice = getDisplayPriceCents(currentSlideItem);
+                const slideSoldOut = !currentSlideItem.inStock || slidePrice <= 0;
+                return (
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      disabled={slideSoldOut}
+                      onClick={() =>
+                        addToCart(currentSlideItem, {
+                          sizeId:
+                            currentSlideItem.category === 'scoops'
+                              ? selectedScoopSize
+                              : undefined,
+                        })
+                      }
+                      className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition ${
+                        slideSoldOut
+                          ? 'bg-espresso/10 text-espresso/50 cursor-not-allowed'
+                          : 'bg-olive text-cream hover:bg-olive-dark shadow-sm'
+                      }`}
+                    >
+                      {!slideSoldOut && <Plus className="w-4 h-4" />}
+                      {slideSoldOut
+                        ? 'Sold Out'
+                        : `Order ${currentSlideItem.name} · ${formatMoney(slidePrice)}`}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setDetailItem(currentSlideItem)}
+                      className="px-3.5 py-2 rounded-full border border-espresso/15 text-xs font-semibold text-espresso/80 hover:border-olive hover:text-olive transition"
+                    >
+                      Sizes &amp; Info
+                    </button>
+                  </div>
+                );
+              })()}
+
+              <div className="flex items-center gap-1.5">
+                {menu.heroPillars.map((slide, idx) => (
+                  <button
+                    key={`dot-${idx}`}
+                    type="button"
+                    onClick={() => setActivePillar(idx)}
+                    aria-label={`Show ${slide.label}`}
+                    className={`h-2 rounded-full transition-all ${
+                      idx === activePillar
+                        ? 'w-7 bg-olive'
+                        : 'w-2 bg-espresso/20 hover:bg-olive/50'
+                    }`}
+                  />
+                ))}
+              </div>
             </div>
           </div>
         </div>
@@ -745,7 +801,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           </div>
 
           {/* Scoop Size Selector Bar (for Scoops & World Flavors) */}
-          {(activeCategory === 'scoops' || activeCategory === 'world-flavors') && (
+          {(activeCategory === 'featured' || activeCategory === 'scoops' || activeCategory === 'world-flavors') && (
             <div className="flex flex-wrap items-center gap-2 p-3 rounded-2xl bg-[#F7F5F0] border border-espresso/10">
               <span className="text-xs font-semibold uppercase tracking-wider text-espresso/60 px-2">
                 Select Size:
