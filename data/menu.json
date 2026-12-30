@@ -31,7 +31,7 @@
       "label": "December Featured",
       "audience": "Limited-Time Holiday Scoop",
       "caption": "Vanilla Plum Cake Delight — Creamy vanilla ice cream swirled with spiced plum cake & dried fruits.",
-      "image": "/images/featured/plum cake slider.jpg"
+      "image": "/images/featured/plumCakeSlider.png"
     },
     {
       "id": "featured",
@@ -39,7 +39,7 @@
       "label": "December Featured",
       "audience": "A Little Maple Magic",
       "caption": "Maple Cinnamon Shortbread — Rich maple syrup, warm cinnamon spice & buttery shortbread crumble.",
-      "image": "/images/featured/maple cenamon slider.jpg"
+      "image": "/images/featured/mapleCenamonSlider.png"
     },
     {
       "id": "featured",
@@ -47,7 +47,7 @@
       "label": "December Featured",
       "audience": "Your Purple Favourite",
       "caption": "Ube — Creamy, vibrant scoop made with real ube, nutty vanilla notes & gentle sweetness.",
-      "image": "/images/featured/ube-slider.jpg"
+      "image": "/images/featured/ubeSlider.png"
     },
     {
       "id": "featured",
@@ -55,7 +55,7 @@
       "label": "December Featured",
       "audience": "Minty. Crunchy. Chocolatey.",
       "caption": "Grasshopper Pie — Cool mint ice cream paired with chocolate cookie crumbles and chocolate chips.",
-      "image": "/images/featured/grosshopper-slider.jpg"
+      "image": "/images/featured/grosshopperSlider.png"
     }
   ],
   "scoopSizes": [
@@ -115,7 +115,7 @@
         "Contains Nuts",
         "Contains Wheat"
       ],
-      "image": "/images/featured/500x600_1.jpg",
+      "image": "/images/featured/vanillaPlum.png",
       "featured": true,
       "inStock": true
     },
@@ -130,7 +130,7 @@
       "dietary": [
         "Contains Wheat"
       ],
-      "image": "/images/featured/500x600.jpg",
+      "image": "/images/featured/MapleCinemon.png",
       "featured": true,
       "inStock": true
     },
