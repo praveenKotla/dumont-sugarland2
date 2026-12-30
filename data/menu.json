@@ -12,15 +12,15 @@
     "hours": [
       {
         "days": "Mon – Thu",
-        "time": "12:00 PM – 10:00 PM"
+        "time": "9:00 AM – 10:00 PM"
       },
       {
         "days": "Fri – Sat",
-        "time": "12:00 PM – 11:00 PM"
+        "time": "9:00 AM – 12:00 AM"
       },
       {
         "days": "Sunday",
-        "time": "12:00 PM – 10:00 PM"
+        "time": "9:00 AM – 10:00 PM"
       }
     ]
   },
@@ -1769,21 +1769,6 @@
         "Iced Only"
       ],
       "image": "/images/rcoffee/winterServed.jpg",
-      "featured": false,
-      "inStock": true
-    },
-    {
-      "id": "coffee-chai-latte",
-      "category": "coffees",
-      "subcategory": "Coffees",
-      "name": "Chai Latte",
-      "origin": "Karafa Coffee & Classics",
-      "priceCents": 0,
-      "description": "Warm, aromatic spiced black tea blended with steamed or chilled milk and finished with light foam and a hint of cinnamon.",
-      "dietary": [
-        "Hot or Iced"
-      ],
-      "image": "/images/rcoffee/chailatte.jpg",
       "featured": false,
       "inStock": true
     },

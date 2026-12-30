@@ -182,7 +182,15 @@ function OptimizedImage({
   );
 }
 
-export default function DumontStorefront({ initialMenu }: { initialMenu: MenuData }) {
+export default function DumontStorefront({
+  initialMenu,
+  showOwnerTools = false,
+  showAboutUs = false,
+}: {
+  initialMenu: MenuData;
+  showOwnerTools?: boolean;
+  showAboutUs?: boolean;
+}) {
   const [menu, setMenu] = useState<MenuData>(initialMenu);
   const [activeCategory, setActiveCategory] = useState<TopCategoryId>('featured');
   const [activePillar, setActivePillar] = useState(0);
@@ -470,6 +478,14 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           </a>
 
           <div className="flex items-center gap-2.5">
+            {showAboutUs && (
+              <a
+                href="/about"
+                className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-full text-espresso/80 hover:text-olive transition"
+              >
+                About Us
+              </a>
+            )}
             <a
               href="#visit"
               className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-full text-espresso/80 hover:text-olive transition"
@@ -477,14 +493,16 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
               <MapPin className="w-3.5 h-3.5 text-olive" />
               Visit Us
             </a>
-            <button
-              onClick={() => setStudioOpen(true)}
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-full border border-espresso/15 text-espresso/80 hover:border-olive hover:text-olive transition"
-              title="Customize photos & descriptions"
-            >
-              <SlidersHorizontal className="w-3.5 h-3.5" />
-              Customize
-            </button>
+            {showOwnerTools && (
+              <button
+                onClick={() => setStudioOpen(true)}
+                className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-full border border-espresso/15 text-espresso/80 hover:border-olive hover:text-olive transition"
+                title="Customize photos & descriptions"
+              >
+                <SlidersHorizontal className="w-3.5 h-3.5" />
+                Customize
+              </button>
+            )}
             <button
               onClick={() => setCartOpen(true)}
               className="inline-flex items-center gap-2 bg-olive text-cream text-sm font-medium px-4 py-2 rounded-full hover:bg-olive-dark transition shadow-sm"
@@ -582,7 +600,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
           {/* Tall Full-Width Stretched Slider Stage */}
           <div
             className="relative w-full overflow-hidden bg-white"
-            style={{ height: 'clamp(220px, 24vw, 380px)' }}
+            style={{ height: 'clamp(242px, 26.4vw, 418px)' }}
           >
             {menu.heroPillars.map((slide, idx) => {
               const isActive = idx === activePillar;
@@ -1055,9 +1073,16 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <p>© {new Date().getFullYear()} {menu.store.name}. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <button onClick={() => setStudioOpen(true)} className="hover:text-cream underline">
-              Owner Studio (Customize Photos)
-            </button>
+            {showAboutUs && (
+              <a href="/about" className="hover:text-cream underline">
+                About Us
+              </a>
+            )}
+            {showOwnerTools && (
+              <button onClick={() => setStudioOpen(true)} className="hover:text-cream underline">
+                Owner Studio (Customize Photos)
+              </button>
+            )}
             <span>{menu.store.instagram}</span>
           </div>
         </div>
@@ -1334,7 +1359,7 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
       })()}
 
       {/* Owner Studio Modal */}
-      {studioOpen && studioItem && (
+      {showOwnerTools && studioOpen && studioItem && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso/50 backdrop-blur-xs">
           <div className="bg-white rounded-3xl max-w-lg w-full p-6 space-y-4 shadow-2xl">
             <div className="flex items-center justify-between">
