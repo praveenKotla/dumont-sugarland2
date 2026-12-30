@@ -1,13 +1,13 @@
 // lib/cloverOrderType.ts
 
 export const ONLINE_PICKUP_ORDER_TYPE_ID =
-  process.env.CLOVER_ORDER_TYPE_ID?.trim() || 'REQUIRED';
+  process.env.CLOVER_ORDER_TYPE_ID?.trim() || 'J3Q1BF08P8RPW';
 
 export const ONLINE_PICKUP_LABEL =
   process.env.CLOVER_ORDER_TYPE_LABEL?.trim() || 'ONLINE PICKUP';
 
-const DEFAULT_TITLE = '*** ONLINE ORDER ***';
-const DEFAULT_ORDER_NOTE = 'ONLINE PICKUP — PREPAID';
+const DEFAULT_TITLE = 'ONLINE PICKUP - PREPAID';
+const DEFAULT_ORDER_NOTE = 'PREPAID (dumontsugarland.com)';
 
 interface CloverOrderType {
   id: string;
@@ -36,7 +36,7 @@ function getCloverConfig(): CloverConfig | null {
     'https://api.clover.com'
   )
     .trim()
-    .replace(/\/+$|^\/+|\/+$/g, '');
+    .replace(/\/+$/g, '');
 
   if (!merchantId || !token) {
     console.warn('[Clover OrderType] Missing CLOVER_MERCHANT_ID or CLOVER_REST_API_TOKEN');
@@ -172,12 +172,4 @@ export async function markOrderAsOnlinePickup(
     console.warn(`[Clover OrderType] Error updating order ${orderId}:`, err);
     return { ok: false, orderTypeId: null };
   }
-}
-
-export function prefixOnlineItemNote(note?: string): string {
-  const cleaned = note?.trim();
-  if (!cleaned) return ONLINE_PICKUP_LABEL;
-  return cleaned.toUpperCase().startsWith('ONLINE')
-    ? cleaned
-    : `${ONLINE_PICKUP_LABEL} | ${cleaned}`;
 }

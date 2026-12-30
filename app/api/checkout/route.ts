@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
 import { getLiveMenu } from '@/lib/cloverMenu';
-import { prefixOnlineItemNote } from '@/lib/cloverOrderType';
 
 interface CartRequestItem {
   id: string;
@@ -55,7 +54,7 @@ export async function POST(req: Request) {
         name: itemName,
         price: unitPriceCents, // Integer in cents
         unitQty: qty,
-        note: prefixOnlineItemNote(cartItem.note).slice(0, 120),
+        ...(cartItem.note ? { note: cartItem.note.slice(0, 120) } : {}),
         ...(taxRateId
           ? {
               taxRates: [

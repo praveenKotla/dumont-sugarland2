@@ -95,11 +95,13 @@ export async function POST(req: Request) {
 
     console.log('[Clover Order Resolved]', { paymentId, orderId });
 
-    // Step 1b: Stamp ONLINE PICKUP orderType + title/note before printing
+    // Step 1b: Put ONLINE PICKUP + PREPAID in the order title before printing
     await markOrderAsOnlinePickup(orderId, {
       baseUrl,
       merchantId,
       token: restApiToken,
+      title: 'ONLINE PICKUP - PREPAID',
+      note: 'PREPAID (dumontsugarland.com)',
     });
 
     // Step 2: Send the Order to the merchant's default Clover order/kitchen printer
