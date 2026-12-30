@@ -24,7 +24,7 @@ import { createCloverCheckout } from '@/lib/checkout';
 
 export interface MenuItem {
   id: string;
-  category: 'scoops' | 'coffee' | 'matcha' | 'sips';
+  category: 'scoops' | 'coffee' | 'matcha' | 'sips' | 'bakery';
   subcategory: string;
   name: string;
   origin: string;
@@ -79,7 +79,8 @@ type TopCategoryId =
   | 'milk-teas'
   | 'fruit-teas'
   | 'smoothies'
-  | 'slushes-falooda';
+  | 'slushes-falooda'
+  | 'bakery';
 
 const TOP_CATEGORIES: { id: TopCategoryId; label: string; subtitle: string }[] = [
   {
@@ -116,6 +117,11 @@ const TOP_CATEGORIES: { id: TopCategoryId; label: string; subtitle: string }[] =
     id: 'slushes-falooda',
     label: 'Slushes & Falooda',
     subtitle: 'Icy fruit slushes with chamoy & Tajín, plus layered Royal Falooda.',
+  },
+  {
+    id: 'bakery',
+    label: 'Bakery',
+    subtitle: 'Flaky croissants, warm muffins, brownies, cake pops & French macarons.',
   },
 ];
 
@@ -273,6 +279,10 @@ export default function DumontStorefront({ initialMenu }: { initialMenu: MenuDat
       return menu.items.filter(
         (i) => i.category === 'sips' && i.subcategory === 'Smoothies'
       );
+    }
+
+    if (activeCategory === 'bakery') {
+      return menu.items.filter((i) => i.category === 'bakery');
     }
 
     // slushes-falooda

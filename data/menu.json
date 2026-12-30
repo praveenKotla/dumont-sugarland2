@@ -1377,6 +1377,316 @@
       "image": "/images/Coffee/white-raspberry-mocha.jpeg",
       "featured": true,
       "inStock": true
+    },
+    {
+      "id": "bakery-almond-croissant",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Almond Croissant",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A golden, buttery croissant filled with rich almond cream and topped with toasted almond flakes. Delicately crisp on the outside, soft and indulgent on the inside, with a delightful nutty sweetness in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Nuts",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Almond Croissant.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-birthday-cake-pop",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Birthday Cake Pop",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A soft, moist vanilla cake center coated in a sweet, creamy confectionery shell and decorated with colorful sprinkles. A bite-sized celebration of sweetness and fun.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Birthday Cake Pop.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-blueberry-muffin",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Blueberry Muffin",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A soft, fluffy, golden-baked muffin bursting with juicy blueberries. Perfectly moist with a delicate sweetness and a delightful fruity flavor in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Blueberry Muffin.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-brownie",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Brownie",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "Rich, crackled dark fudge brownie with a dense, gooey chocolate center and deep cocoa flavor.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Brownie.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "bakery-butter-crossaints",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Butter Crossaints",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "Flaky, golden-baked French butter croissant with delicate, airy layers and rich cultured butter flavor.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/ButterCrossiant.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "bakery-cake-pops-cookies-cream",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Cake Pops Cookies & Cream",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A delightful cookies-and-cream cake pop wrapped in a snowy white coating and finished with chocolate cookie crumbles. A bite-sized indulgence with the perfect blend of creamy sweetness and cookie crunch.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Birthday Cake Pop.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-cardamom-almond-croissant",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Cardamom Almond Croissant",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "Twice-baked flaky croissant filled with rich almond frangipane, topped with toasted sliced almonds, and infused with aromatic green cardamom.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Nuts",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Cardimom Almond Crossiant.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "bakery-choclate-chip-cookie",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Choclate Chip Cookie",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A classic buttery cookie with golden, crisp edges and a soft, chewy center, generously loaded with rich chocolate chips. A timeless indulgence in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Chocolate Chip Cookie.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-choclate-chip-muffin",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Choclate Chip Muffin",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A rich, moist chocolate muffin generously loaded with decadent chocolate chips. Soft, fluffy, and bursting with double the chocolate goodness in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Double Chocolate Muffin.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-choclate-croissant",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Choclate Croissant",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A golden, buttery croissant with delicate, flaky layers wrapped around a rich, decadent chocolate filling. A classic French indulgence with the perfect balance of buttery richness and chocolatey goodness.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Chocolate Croissant.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-choclate-decandant-cake-slice",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Choclate Decandant Cake Slice",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A luxuriously rich, moist chocolate cake with velvety chocolate layers and a smooth, indulgent finish. A heavenly treat for chocolate lovers, delivering pure chocolate bliss in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Chocolate Decadence.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-cinnamon-roll-croissant",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Cinnamon Roll Croissant",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A golden, buttery croissant with delicate, flaky layers swirled with sweet cinnamon goodness. The perfect fusion of a classic cinnamon roll and a French croissant, delivering warmth and indulgence in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Cinnamon Roll Croissant.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-kouign-annam",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Kouign Annam",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A classic French pastry with delicate, buttery layers and a beautifully caramelized golden crust. Crispy on the outside, soft and flaky on the inside, with the perfect balance of sweetness and buttery richness.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/hero/coffee-matcha.webp",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-macarons",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Macarons",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "Delicate French almond meringue cookies with crisp shells, chewy centers, and smooth, flavorful fillings.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Nuts",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/macarons.jpeg",
+      "featured": true,
+      "inStock": true
+    },
+    {
+      "id": "bakery-mini-almond-croissant",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Mini Almond Croissant",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "Bite-sized, buttery, flaky croissants filled with luscious almond cream and topped with toasted almond flakes. A delightful little indulgence packed with rich, nutty goodness.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Nuts",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Mini Almond Croissants.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-molten-lava-choclate-cake",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Molten Lava Choclate Cake",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A decadent chocolate cake with a soft, delicate exterior and a luscious molten chocolate center that flows with every spoonful. Rich, velvety, and irresistibly indulgent.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Molten Lava Cake.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-pistachio-bomb",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Pistachio Bomb",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A golden, buttery, flaky croissant loaded with luscious pistachio cream and decadent brownie bites, bringing together rich chocolatey goodness and nutty indulgence in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Nuts",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Pistachio Bomb Croissan.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-pistachio-croissant",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Pistachio Croissant",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A golden, buttery croissant with delicate, flaky layers filled with velvety pistachio cream. A perfect balance of nutty richness, subtle sweetness, and melt-in-your-mouth goodness.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Nuts",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Pistachio Croissant.jpeg",
+      "featured": false,
+      "inStock": true
+    },
+    {
+      "id": "bakery-sticky-bun",
+      "category": "bakery",
+      "subcategory": "Bakery",
+      "name": "Sticky Bun",
+      "origin": "Fresh Bakery",
+      "priceCents": 0,
+      "description": "A soft, buttery pastry swirled with warm cinnamon and coated in a rich, gooey caramel glaze. Perfectly golden, deliciously sticky, and irresistibly indulgent in every bite.",
+      "dietary": [
+        "Fresh Baked",
+        "Contains Wheat"
+      ],
+      "image": "/images/Bakery/Sticky Bun.jpeg",
+      "featured": false,
+      "inStock": true
     }
   ],
   "faqs": [
